@@ -194,7 +194,7 @@ var searchData=
   ['restmatrix_191',['RestMatrix',['../class_model.html#a25a3442a616179118ee5ebbd199547a9',1,'Model']]],
   ['restore_192',['Restore',['../classgw_1_1_i_g_w_render_state_set.html#ab652d09b4f04fa0fd1ee089429476832',1,'gw::IGWRenderStateSet::Restore()'],['../classgw_1_1_i_g_w_sampler_state_set.html#ae56f730a49da7589c43b2c0c08abcd99',1,'gw::IGWSamplerStateSet::Restore()'],['../class_c_direct_sound_manager.html#ad9f908c42048bd27def5465062d6e557',1,'CDirectSoundManager::Restore()']]],
   ['restoretarget_193',['RestoreTarget',['../struct_target_texture.html#aaf28cceebf50dc7bf75a06382d92f2ba',1,'TargetTexture::RestoreTarget(IDirect3DDevice9 *device)'],['../struct_target_texture.html#aaf28cceebf50dc7bf75a06382d92f2ba',1,'TargetTexture::RestoreTarget(IDirect3DDevice9 *device)']]],
-  ['result_194',['Result',['../class_c_start_task.html#ad250e8556155769aabfd093df962989e',1,'CStartTask::Result()'],['../class_c_nesys_comm_task_1_1_process.html#a1c50f6771884b950e2165e02571c657b',1,'CNesysCommTask::Process::Result()'],['../class_c_start_task.html#ad250e8556155769aabfd093df962989e',1,'CStartTask::Result()'],['../judge_8h.html#a28287671eaf7406afd604bd055ba4066',1,'Result:&#160;judge.h'],['../guide_judging.html#autotoc_md32',1,'Result']]],
+  ['result_194',['Result',['../class_c_start_task.html#ad250e8556155769aabfd093df962989e',1,'CStartTask::Result()'],['../class_c_nesys_comm_task_1_1_process.html#a1c50f6771884b950e2165e02571c657b',1,'CNesysCommTask::Process::Result()'],['../class_c_start_task.html#ad250e8556155769aabfd093df962989e',1,'CStartTask::Result()'],['../judge_8h.html#a28287671eaf7406afd604bd055ba4066',1,'Result:&#160;judge.h'],['../guide_judging.html#autotoc_md38',1,'Result']]],
   ['result_195',['result',['../class_c_start_task.html#a85d6d927a05e90e780a02fe68aa022f2',1,'CStartTask::result'],['../class_c_nesys_comm_task_1_1_process.html#a44fa6e164c6b2d0f3ba2bc44887c94c0',1,'CNesysCommTask::Process::result'],['../selectmusic_8cpp.html#a8b2e13c78efca330f06b6ddcd7464b41',1,'result:&#160;selectmusic.cpp']]],
   ['result_2ecpp_196',['result.cpp',['../result_8cpp.html',1,'']]],
   ['result_2eh_197',['result.h',['../result_8h.html',1,'']]],
@@ -280,7 +280,7 @@ var searchData=
   ['running_277',['Running',['../class_c_seq___base.html#af1c40d5db1d428a6b1949cc6ad01a5ad',1,'CSeq_Base']]],
   ['running_278',['running',['../class_c_seq___base.html#a6426eafb1e31eb6a928acf779984c9a4',1,'CSeq_Base::running'],['../class_tune_log.html#a3ea5df907023b8bccaeeb67e06a03d05',1,'TuneLog::running']]],
   ['runningtext_279',['RunningText',['../class_running_text.html',1,'RunningText'],['../class_running_text.html#af75e7669a364c888107eaad608b4c8f3',1,'RunningText::RunningText()']]],
-  ['runs_280',['How a script runs',['../task_8h.html#autotoc_md42',1,'']]],
+  ['runs_280',['How a script runs',['../task_8h.html#autotoc_md48',1,'']]],
   ['runscript_281',['RunScript',['../sequence_8cpp.html#a34f1423dcefe1862758305d493406150',1,'RunScript(CSeq_Base *script, SeqCommand *commands, int fresh):&#160;sequence.cpp'],['../task_8h.html#a34f1423dcefe1862758305d493406150',1,'RunScript(CSeq_Base *script, SeqCommand *commands, int fresh):&#160;sequence.cpp']]],
   ['rvb_282',['rvb',['../struct_movie_files.html#afbf76945ba5ab7768b1fafc598b7117c',1,'MovieFiles']]]
 ];

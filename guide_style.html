@@ -126,14 +126,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide_style.ht
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_style"></a></p>
 <p>For everybody who describes this code, people and AI models. The example to follow is <span class="tt">decomp/src/judge.h</span>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md40"></a>
 Before writing</h1>
 <ol type="1">
 <li>Read the function <b>and its callers</b>. A name is a working name that one of us made up. It can be wrong: <span class="tt"><a class="el" href="class_judge.html#a08cdb214a886233773717e80d597842f" title="Makes the note&#39;s grade from the boosters&#39; parts, and misses the parts that are still open.">Judge::Resolve()</a></span> has a parameter called <span class="tt">lowest</span> that takes the best grade.</li>
 <li>The original wins. If the source does not settle a question, look at the binary (<span class="tt">pseudo.py</span>, <span class="tt">lift.py</span>, <span class="tt">emulator.py</span>).</li>
 <li>Do not guess. Write what the code does. If you suspect a reason, mark it with <span class="tt">@unsure</span>.</li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md41"></a>
 Where it goes</h1>
 <ul>
 <li>What a <b>header</b> declares is described in the header. The comment goes above the declaration and above its <span class="tt">// EXTERN:</span> line.</li>
@@ -145,7 +145,7 @@ Where it goes</h1>
 <li>No line of a comment may begin with <span class="tt">struct</span> or <span class="tt">class</span> in the first column.</li>
 <li>Facts about how something was proven stay in <span class="tt">decomp/FINDINGS.md</span>. Link to it, do not copy it.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md42"></a>
 How a function is described</h1>
 <div class="fragment"><div class="line"></div>
 <div class="line"><span class="keywordtype">int</span> Grade(<span class="keyword">const</span> <a class="code hl_struct" href="struct_note.html">Note</a>* note, <span class="keywordtype">int</span> now);</div>
@@ -173,7 +173,7 @@ How a function is described</h1>
 <p><b>Simple getters and setters get one line.</b> Write what the value means, not "returns x". Name the caller in the same line if there are only one or two:</p>
 <div class="fragment"><div class="line"></div>
 <div class="line"><span class="keywordtype">unsigned</span> Shields();</div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md43"></a>
 Fields, types and enums</h1>
 <ul>
 <li>A field gets its offset first, then meaning, unit and special values: <span class="tt">///&lt; +0F4 When that began, in ms. -1 for never.</span></li>
@@ -184,7 +184,7 @@ Fields, types and enums</h1>
 <li>A field called <span class="tt">unknown...</span> says what is known: where it comes from, who touches it, or "Unknown. Nothing in the decompiled source uses it." Search before you write that.</li>
 <li>A table or variable says what one entry is, its unit, and who uses it. For a script table: which screen it runs and in short what it does.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md44"></a>
 Words</h1>
 <ul>
 <li>Short, plain sentences. Someone who does not know the game must be able to follow.</li>
@@ -194,7 +194,7 @@ Words</h1>
 <li>Names on the screen in capitals, as in the game: GREAT, SAFE, AD-LIB.</li>
 <li><span class="tt">#NAME</span> links an enum value or a field of the same class, <span class="tt">Name()</span> a function, <span class="tt">Class::Name</span> everything else.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md45"></a>
 Code that is not decompiled</h1>
 <p><span class="tt">port</span>, the tests and the tools follow the same rules, with these differences:</p>
 <ul>
@@ -204,7 +204,7 @@ Code that is not decompiled</h1>
 <li><b>Tests:</b> one line for each function, type, field and variable. Parameters need nothing. For a test case: what it proves.</li>
 <li><b>Python:</b> a docstring for every function and type, also for functions inside functions. One line, more only if needed.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md40"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md46"></a>
 Check it</h1>
 <div class="fragment"><div class="line">build\venv\Scripts\python decomp\tools\docs.py</div>
 </div><!-- fragment --><p>builds both parts of the site and fails for anything without a description, a wrong parameter name, a broken link, or a caller that does not call. While writing, use the quick form, which also makes sure that the code is still the same:</p>

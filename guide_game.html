@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide_game.htm
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_game"></a></p>
 <p>The whole program is a list of <b>tasks</b>. Each screen is one task, and three tasks above them decide which screen comes next. This page follows them in order.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 One frame</h1>
 <p>The program runs 60 frames per second. In each one, in this order:</p>
 <ol type="1">
@@ -136,7 +136,7 @@ One frame</h1>
 <li>Every task gets <span class="tt">Draw()</span>, then the picture is shown.</li>
 </ol>
 <p>Screens count frames, not time. The song does too: its clock is the frame number times 1000/60 ms, and <a class="el" href="class_c_tune_game_manager.html#a5d3646168b83d84c544bee4918804ba5" title="Moves the music back in step with the frames.">CTuneGameManager::SyncMusic()</a> moves the music if it drifts away from that.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 A screen</h1>
 <p>Every screen is a <a class="el" href="class_c_seq_task_base.html" title="A screen, or a task that starts screens.">CSeqTaskBase</a> with these states:</p>
 <table class="markdownTable">
@@ -155,7 +155,7 @@ A screen</h1>
 </table>
 <p>What a screen does is mostly a <b>script</b>: a table of <a class="el" href="struct_seq_command.html" title="One row of a script.">SeqCommand</a> rows such as "play this part of the movie", "wait for that label", "call this function until it answers yes". <a class="el" href="class_c_seq___base.html" title="A running script and the movie it moves.">CSeq_Base</a> runs it a little further every frame.</p>
 <p>A parent starts a child with <a class="el" href="struct_task_place.html#ad32fa13bf15000c885ab2f40c8164898" title="Puts a task into the list and calls its Init() at once.">TaskPlace::Start()</a> and asks each frame with <span class="tt">HasChild()</span> whether it is still there. That is all the coordination there is.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 1. Startup</h1>
 <p>The original begins at <span class="tt">0063C360</span>. It reads <span class="tt">system.cfg</span>, <span class="tt">expconfig.cfg</span>, <span class="tt">debug.cfg</span> and <span class="tt">score.cfg</span>, then makes the Direct3D device, the renderers and fonts, the movie player and the input. Then, a step per frame (<span class="tt">0063C860</span>):</p>
 <ol type="1">
@@ -167,7 +167,7 @@ A screen</h1>
 <li>Start <a class="el" href="class_c_game_total_task.html" title="The outer loop of the program.">CGameTotalTask</a>. From here on it is in charge.</li>
 </ol>
 <dl class="section note"><dt>Note</dt><dd>The original also checks the cabinet's computer, coin box and network, and shows errors. Our program (<span class="tt">port/flow/main.cpp</span>) leaves that out.</dd></dl>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 2. The outer loop: CGameTotalTask</h1>
 <p>It repeats four phases for as long as the program runs:</p>
 <div class="fragment"><div class="line"> Notice ──► Attract loop ──► Start screen ──► Game ──┐</div>
@@ -188,7 +188,7 @@ A screen</h1>
 <td class="markdownTableBodyNone">Game  </td><td class="markdownTableBodyNone"><a class="el" href="class_c_game_task.html" title="One credit, from the start screen to game over.">CGameTask</a>  </td><td class="markdownTableBodyNone">The game is over  </td></tr>
 </table>
 <p>Next to them it keeps <a class="el" href="class_c_stage_bgm_task.html" title="Plays the preview of a song once and then a menu tune.">CStageBgmTask</a>, the previews in the song list, and <a class="el" href="class_c_voice_task.html" title="Says the navigator&#39;s lines one after the other.">CVoiceTask</a>, the navigator's voice.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 3. Attract loop: CDemoLoopTask</h1>
 <p>While nobody plays, screens follow each other and start again:</p>
 <p><b>logos</b> (<a class="el" href="class_c_signature_task.html" title="The logos of Taito and ZUNTATA, two seconds each.">CSignatureTask</a>) → <b>news</b> (<a class="el" href="class_c_news_task.html" title="Pictures over the whole screen, one after the other, 15 seconds each.">CNewsTask</a>) → <b>title</b> (<a class="el" href="class_c_title_task.html" title="The title, with its own music and the coin prompt.">CTitleTask</a>) → <b>hit chart</b> → <b>demo</b> (<a class="el" href="class_c_demo_play_task.html" title="A song with the catch phrases of the game.">CDemoPlayTask</a>) → <b>ranking</b> → logos</p>
@@ -198,7 +198,7 @@ A screen</h1>
 <li>After a game the ranking comes first, if there is one.</li>
 <li>Hit chart and ranking need the server. Our program skips both.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
 4. Start screen: CStartTask</h1>
 <ol type="1">
 <li>Wait for a NESiCA card, or for the button to play without one.</li>
@@ -208,7 +208,7 @@ A screen</h1>
 </ol>
 <p>Every question has a time limit. When it runs out, the attract loop comes back.</p>
 <dl class="section note"><dt>Note</dt><dd>In our program the card is a file, there is always a card, and play is free.</dd></dl>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 5. The game: CGameTask</h1>
 <p><a class="el" href="class_c_game_task.html#a96646e5e23223fab77b8c4fbc85e1b8a" title="Runs the current state, one step per frame.">CGameTask::Update()</a> is one long list of steps, <a class="el" href="credit_8h.html#af20f26d4dd00b8c250a6496db6e5dfbd" title="CGameTask::credit, where the credit is.">CreditState</a>. In the order in which a solo player meets them:</p>
 <table class="markdownTable">
@@ -241,7 +241,7 @@ A screen</h1>
 <li><b>A guest</b> skips the rewards.</li>
 <li><a class="el" href="struct_stamps.html" title="The player&#39;s stamp card.">Stamps</a>, event rewards, matching, event rules and the unlock shop belong to this list too. They need the server or a second cabinet, so our program skips them.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
 6. One song: CGameMainTask</h1>
 <p><a class="el" href="class_c_game_main_task.html" title="The screen in which a song is played.">CGameMainTask</a> only calls <a class="el" href="class_c_tune_game_manager.html#aba5ddb6792571fdfd4693cecbfb2b50e" title="One frame of the song, from the first loading step to the end.">CTuneGameManager::Run()</a>, which goes through <a class="el" href="tune_8h.html#ae89a94b52788148ba2ec11bafe138a77" title="The steps of CTuneGameManager::Run(), kept in CTuneGameManager::step_.">TuneStep</a>:</p>
 <ol type="1">
@@ -257,10 +257,10 @@ A screen</h1>
 <li><b>End</b>: when the song's length is over, or two seconds after the tenth MISS with the item BREAK. The result goes to <a class="el" href="class_c_player_data.html#af9525869ca3f99e5fbf8b5107b3efeb6" title="Adds the result of a song.">CPlayerData::AddResult()</a>, where the result screen finds it.</li>
 </ol>
 <p>A failed gauge does not end a song. It only decides at the end whether the song is cleared.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
 7. Game over: CGameOverTask</h1>
 <p>It saves the choices for the next visit, waits until they are stored, shows "thank you for playing" and lets the navigator say goodbye. Then <a class="el" href="class_c_game_task.html" title="One credit, from the start screen to game over.">CGameTask</a> ends, <a class="el" href="class_c_game_total_task.html" title="The outer loop of the program.">CGameTotalTask</a> switches back to the attract loop, and everything starts again with section 3.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
 Where to look in the source</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">

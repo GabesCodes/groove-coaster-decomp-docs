@@ -34,9 +34,17 @@ var NAVTREE =
       [ "Optional: compare with the original", "guide_setup.html#autotoc_md9", null ],
       [ "Linux and other systems", "guide_setup.html#autotoc_md10", null ]
     ] ],
+    [ "Game files", "guide_gamefiles.html", [
+      [ "The two folders", "guide_gamefiles.html#autotoc_md11", null ],
+      [ "Version 4.71", "guide_gamefiles.html#autotoc_md12", null ],
+      [ "Update to 4.74", "guide_gamefiles.html#autotoc_md13", null ],
+      [ "Check your version", "guide_gamefiles.html#autotoc_md14", null ],
+      [ "Two files that can be damaged", "guide_gamefiles.html#autotoc_md15", null ],
+      [ "When something is wrong", "guide_gamefiles.html#autotoc_md16", null ]
+    ] ],
     [ "Controls", "guide_controls.html", [
-      [ "Keyboard", "guide_controls.html#autotoc_md11", null ],
-      [ "Controllers", "guide_controls.html#autotoc_md12", null ]
+      [ "Keyboard", "guide_controls.html#autotoc_md17", null ],
+      [ "Controllers", "guide_controls.html#autotoc_md18", null ]
     ] ],
     [ "Gameplay", "guide_gameplay.html", "guide_gameplay" ],
     [ "Original addresses", "addresses.html", null ],
@@ -73,19 +81,19 @@ var NAVTREEINDEX =
 "common2d_8cpp.html#a1145e279a6b2427192edaa83fa88200c",
 "custom_8cpp.html#aa90b5670e9a30cece8acc6cf1377211b",
 "drawlist_8cpp.html#a26245770cf7271d8fdf7465244d3d592",
-"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004aaf7c118e8e01fba26de9975c8bb8b1a6",
-"panel_8cpp.html#ae017f906d6718f67e7c634a93627cedd",
-"scenery_8cpp.html#aeb076416a9421e1a117f612afa01b582",
-"selectmusic_8cpp.html#abb6b69063bc32e29c0ee6e49ee47603c",
-"soundtasks_8cpp.html",
-"struct_camera_key.html#a1a1882df98c8bbbf82edf0384a66b296",
-"struct_exp_config.html#aadda73d00604f2226d50a4afc43d7fa8",
-"struct_line_renderer.html#a1c0f5dc2464f6e7cab48d093957857eb",
-"struct_moving_point.html#a292b6833ebfe3aef2ae4864bf42cd4f1",
-"struct_prop.html#ad0b9823f71fc8a68146d8cb62c53adb5",
-"struct_screen_renderer.html#a91960798a445d1fc212fc3d498783952",
-"struct_test_config.html#a80233fa67fc75b185d64632730f0ae24",
-"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fac87c80a250b299db5642f9c609499a05"
+"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a68d2cceb071f30c4b3ffbefdf0499137",
+"panel_8cpp.html#a4f4ef1b17202882ec15d08293e110f51",
+"scenery_8cpp.html#a42b4e206dbc408adf8ba2c4e7cde8563",
+"selectmusic_8cpp.html#aa925346a008af50f3f4fd772451e4381",
+"sound_8cpp.html#ae1cbe3e0036c533e9796a5ddb7762ac1",
+"struct_back_vertex.html",
+"struct_exp_config.html#a9f1f4116f51da876a74c5972d4e815c4",
+"struct_judge_config.html#aee43bdd48d7f870f42ff6dc842c89f81",
+"struct_movie_files.html#a9a859a0003d0017800b6b603dc012893",
+"struct_prop.html#aabadc5434c17a61c910341af67366259",
+"struct_screen_place.html",
+"struct_test_config.html",
+"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003faa16660a9b48a98f5daa0e1d0a8838887"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

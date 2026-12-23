@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['6_20one_20song_3a_20cgamemaintask_0',['6. One song: CGameMainTask',['../guide_game.html#autotoc_md20',1,'']]],
+  ['6_20one_20song_3a_20cgamemaintask_0',['6. One song: CGameMainTask',['../guide_game.html#autotoc_md26',1,'']]],
 ["600b70_0", ["600b70 CloseScreen", ["../reward_8cpp.html#a06c4eebceedecb8220228bc639b2e94d", 1, ""]]],
 ["600ba0_1", ["600ba0 HideTitle", ["../reward_8cpp.html#a1b88e22a6e49c6dcf8972b4252fce6f0", 1, ""]]],
 ["600bc0_2", ["600bc0 ShowTitle", ["../reward_8cpp.html#a740a366ffa955125843079c9e63bc38d", 1, ""]]],

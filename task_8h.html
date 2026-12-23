@@ -269,7 +269,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Tasks, and the scripts that run a screen. </p>
 <p>Everything that happens in every frame is a <b>task</b> (<a class="el" href="classgw_1_1_g_w_task.html" title="A task: something the program does in every frame.">gw::GWTask</a>) in one list of the engine. A screen is a <a class="el" href="class_c_seq_task_base.html" title="A screen, or a task that starts screens.">CSeqTaskBase</a>: a task that loads movies, runs scripts and can have child tasks. See <a class="el" href="guide_game.html" title="From startup to game over">the guide</a> for how the screens follow each other.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md42"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md48"></a>
 How a script runs</h3>
 <p>A <b>script</b> is a table of <a class="el" href="struct_seq_command.html" title="One row of a script.">SeqCommand</a> rows, its <b>steps</b>. <a class="el" href="class_c_seq___base.html#a3709e04ff13c7adb70aff2f9a20d58d4" title="Runs the script for one frame: both threads up to their next wait, then eachFrame,...">CSeq_Base::Step()</a> goes on with it once per frame. Steps are done one after the other <b>in the same frame</b> until one of them has to wait. So a script that jumps back without ever waiting stops the whole program.</p>
 <ul>

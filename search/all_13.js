@@ -29,7 +29,7 @@ var searchData=
   ['kenglishsheets_26',['kEnglishSheets',['../tunehud_8cpp.html#a72b04414d38e2ca8e40be61bd942de88',1,'tunehud.cpp']]],
   ['kept_27',['kept',['../struct_seq_thread.html#a4439a2118162aeb3577d18772968b5e8',1,'SeqThread']]],
   ['key_28',['key',['../struct_item_data.html#af4dc93aeaa53569e273a937bbef36dcb',1,'ItemData::key'],['../struct_navigator_data.html#aec8f37dd1fb5c09aaf6540b62fceacb5',1,'NavigatorData::key']]],
-  ['keyboard_29',['Keyboard',['../guide_controls.html#autotoc_md11',1,'']]],
+  ['keyboard_29',['Keyboard',['../guide_controls.html#autotoc_md17',1,'']]],
   ['keycost_30',['KeyCost',['../session_8cpp.html#a8a2f2cdf41609b8287e5bfd8c9697974',1,'session.cpp']]],
   ['keydown_31',['KeyDown',['../frame_8cpp.html#a6cf510aff9661e72b0d56730ade6514d',1,'frame.cpp']]],
   ['keyindex_32',['KeyIndex',['../class_stage_data.html#a460ebdcde392a6ea6eb5c302aa2f1b6b',1,'StageData']]],

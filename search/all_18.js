@@ -141,7 +141,7 @@ var searchData=
   ['playwithcard_138',['PlayWithCard',['../start_8cpp.html#aa6b7563c5164dc37a7ef8ce2c4110c6e',1,'start.cpp']]],
   ['point_139',['point',['../class_score_state.html#a28fb000ebb692097acada914e0540ea3',1,'ScoreState']]],
   ['point2_140',['Point2',['../struct_point2.html',1,'']]],
-  ['points_141',['Points',['../guide_judging.html#autotoc_md29',1,'']]],
+  ['points_141',['Points',['../guide_judging.html#autotoc_md35',1,'']]],
   ['points_142',['points',['../struct_event_reward.html#ac2fffda5c595a74165d3142193d40c6b',1,'EventReward::points'],['../struct_group_buffers.html#a1fc9aa6bc6618cb2cf1c542fa31a553f',1,'GroupBuffers::points'],['../struct_record_entry_1_1_0fstruct_0e_8____unnamed0_____8event.html#adf1650d759f030715bbaa8dd4a9c1076',1,'RecordEntry::[union].__unnamed0__::[struct].__unnamed0__.event::points'],['../stage_8cpp.html#a8539e914bf0865390e5cae0d788635f5',1,'points:&#160;stage.cpp']]],
   ['pointvalue_143',['PointValue',['../class_score_state.html#ae2038ffc862828ec9255158e6661c021',1,'ScoreState']]],
   ['popworld_144',['PopWorld',['../draw_8cpp.html#ad7e6bc713f1619835d5737746cab2746',1,'PopWorld(IDirect3DDevice9 *device):&#160;draw.cpp'],['../draw_8h.html#ad7e6bc713f1619835d5737746cab2746',1,'PopWorld(IDirect3DDevice9 *device):&#160;draw.cpp']]],

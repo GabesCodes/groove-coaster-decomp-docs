@@ -1,7 +1,9 @@
 var searchData=
 [
-  ['4_20play_0',['4. Play',['../guide_setup.html#autotoc_md8',1,'']]],
-  ['4_20start_20screen_3a_20cstarttask_1',['4. Start screen: CStartTask',['../guide_game.html#autotoc_md18',1,'']]],
+  ['4_2071_0',['Version 4.71',['../guide_gamefiles.html#autotoc_md12',1,'']]],
+  ['4_2074_1',['Update to 4.74',['../guide_gamefiles.html#autotoc_md13',1,'']]],
+  ['4_20play_2',['4. Play',['../guide_setup.html#autotoc_md8',1,'']]],
+  ['4_20start_20screen_3a_20cstarttask_3',['4. Start screen: CStartTask',['../guide_game.html#autotoc_md24',1,'']]],
 ["401000_0", ["401000 SystemText", ["../text_8h.html#acf5770a9955e97732dbc3702208d565d", 1, ""]]],
 ["401040_1", ["401040 Inputs", ["../input_8h.html#a9c6ef10ba4b989f38a0ca5bd0aa397da", 1, ""]]],
 ["4010d0_2", ["4010d0 CInputManager::Opened", ["../class_c_input_manager.html#a181d5a21d8d2df973142a1eb8ea1e699", 1, ""]]],

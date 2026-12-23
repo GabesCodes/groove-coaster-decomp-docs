@@ -126,12 +126,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide_judging.
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_judging"></a></p>
 <p>Two classes turn presses into a result. <a class="el" href="class_judge.html" title="Judges one player&#39;s presses against the notes of the song.">Judge</a> decides <b>what happened</b> to each note. <a class="el" href="class_score_state.html" title="One player&#39;s score.">ScoreState</a> decides <b>what it is worth</b>. This page explains both with the values of the installed game. The details are in <span class="tt"><a class="el" href="judge_8h.html" title="Judging: which press belongs to which note, how good it was, and whether the hit audio is heard.">judge.h</a></span>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
 The clock</h1>
 <p><a class="el" href="class_c_tune_game_manager.html#acdff237cca0cc68d647813f778601847" title="Judges and scores the next frame and starts the sounds and sprites that answer the player.">CTuneGameManager::UpdateFeedback()</a> calls <a class="el" href="class_judge.html#ac57038fa4926f829aa9028900c977c3f" title="Judges one frame, 1/60 second.">Judge::Update()</a> and then <a class="el" href="class_score_state.html#a21bf15cf1d08b70b09fa6fa1803ce038" title="Counts what the judge has settled since the last call.">ScoreState::Update()</a> once per frame, 60 times per second of song. The time is always <span class="tt">frame * 1000 / 60</span>, cut to whole milliseconds. How fast the picture is drawn has no influence on the score.</p>
 <p>The judge adds the input correction (<span class="tt">JudgTimeOffset</span> of <span class="tt">system.cfg</span> plus the song's own value, both 0) and calls the result <b>judging time</b>. All times in <span class="tt"><a class="el" href="judge_8h.html" title="Judging: which press belongs to which note, how good it was, and whether the hit audio is heard.">judge.h</a></span> mean this one.</p>
 <p>Original and rebuilt code calculate with 24 bits of precision on the x87 unit, because Direct3D sets it so. With another setting the last digits of the score can differ.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
 Notes</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -158,7 +158,7 @@ Notes</h1>
 <p>An <b>AD-LIB</b> is a hidden tap. Hitting it gives points and chain. Missing it costs nothing.</p>
 <dl class="section user"><dt>Not certain</dt><dd>The names on screen for dual hold and spin are not taken from the program. The others are in the item descriptions of <span class="tt">item.dat</span>.</dd></dl>
 <p>Items can change notes before the song starts, see <a class="el" href="class_stage_data.html#ac396ee2c333ffbddd00a2edee4f3fd40" title="Works out everything that is not in the file.">StageData::Prepare()</a>. EASY TARGET makes slides to taps and sustained notes to holds. ONE HAND makes critical notes to taps and dual holds to holds. <a class="el" href="struct_note.html#ab8aeda57d7d5dbe6080b37ad6d90c9ef" title="+04 The kind before EASY TARGET, ONE HAND and the joining of two taps changed it.">Note::originalKind</a> keeps the first kind, because the points are shared out as if nothing had changed.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
 The window of a note</h1>
 <div class="fragment"><div class="line">      earlyStart      early          time          late        lateEnd</div>
 <div class="line">───────────┼────────────┼──────────────┼─────────────┼────────────┼────► ms</div>
@@ -182,11 +182,11 @@ The window of a note</h1>
 <td class="markdownTableBodyNone">Hard, Extra  </td><td class="markdownTableBodyRight">±134 ms  </td><td class="markdownTableBodyRight">below 33.5  </td><td class="markdownTableBodyRight">below 67  </td><td class="markdownTableBodyRight">below 134  </td><td class="markdownTableBodyRight">±168 ms  </td></tr>
 </table>
 <p>For a slide GREAT and COOL grow with the window: again a quarter and a half of it. GREAT is never below 32 ms (<span class="tt">GreatMinTime</span>), which none of these windows reaches. See <a class="el" href="class_judge.html#a5aac4c30b776f4c5a8d27883928d1b48" title="Grades a press by its distance from the note.">Judge::Grade()</a>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
 Sustained notes</h1>
 <p>Beginning one must happen inside the window, but <b>when</b> gives no grade. What counts is the part of the length that was held: 80 % GREAT, 60 % COOL, 40 % GOOD, else MISS. If the last 20 % of a note are shorter than 66.7 ms, letting go up to 66.7 ms early still gives GREAT. See <a class="el" href="class_judge.html#aebbf7abba604e5b5345f8160c3bc9baa" title="Grades a sustained note by the part of its length that was held.">Judge::GradeSustain()</a>.</p>
 <p>While it lasts, a note also gives <b>ticks</b>, one every 100 ms. They begin a quarter of the early window after the note.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
 What Judge does in a frame</h1>
 <ol type="1">
 <li><b>Find.</b> <a class="el" href="class_judge.html#a55ea1169737d86c555010c7312fc00e4" title="Finds the notes that can be played now: at most one per lane, the first that is still open.">Judge::FindTargets()</a> looks for the first open note of each lane. Only the earliest can be played, plus others at the same time or during a sustained note. There are two lanes at most. The second one is for pairs.</li>
@@ -196,7 +196,7 @@ What Judge does in a frame</h1>
 <li><b>Free taps.</b> A press that no note asked for makes a sound, but not within 200 ms after a judgement.</li>
 <li><b>Hit audio.</b> The hits of the chart are in a sound file of their own. <a class="el" href="class_judge.html#a9a6da6f5c6f45cc4505cccc399b4fc18" title="Decides whether a lane&#39;s hit audio is heard in this frame.">Judge::GateShot()</a> silences it after a MISS until the next hit.</li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
 Items</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -214,7 +214,7 @@ Items</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">BREAK  </td><td class="markdownTableBodyNone">The tenth MISS ends the song  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
 Points</h1>
 <p>A perfect play is worth exactly 1,000,000:</p>
 <table class="markdownTable">
@@ -244,7 +244,7 @@ Points</h1>
 </table>
 <p><a class="el" href="class_score_state.html#ae2038ffc862828ec9255158e6661c021" title="Adds up what all notes and ticks of the chart are worth, by their kinds before items changed them.">ScoreState::PointValue()</a> adds up the weights of the chart, and 850,000 divided by the sum is the value of one unit. GREAT gives all of a note's points, COOL 75 %, GOOD 50 %. Ticks are always full.</p>
 <p>Adding many small numbers leaves an error in the last digits. So a play with only GREAT, the full chain and every AD-LIB is set to exactly 850,000 at the end. That does not happen if an item changed the notes.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
 Chain</h1>
 <ul>
 <li>A hit adds 1. Critical notes and dual holds add 2.</li>
@@ -253,7 +253,7 @@ Chain</h1>
 <li>A MISS sets it to 0. A missed AD-LIB does not.</li>
 </ul>
 <p>Because of the multiplication the chain is much higher than the number of notes. <a class="el" href="class_score_state.html#a9775b0cdd63b291c0a7b3f65eec4d237" title="Starts a new song.">ScoreState::Setup()</a> finds the highest possible one by playing the chart once with GREAT everywhere.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
 Gauge</h1>
 <p>It starts at 30 % on Simple, 20 % on Normal and 10 % on Hard and Extra. From 70 % on the song counts as cleared, <a class="el" href="class_score_state.html#ae1a28acfa9208aa0ea2e354db5e6cf5e" title="Whether the gauge is at 70 percent or more.">ScoreState::IsClear()</a>.</p>
 <p>What a grade changes depends on the difficulty and on how full the gauge is already. For Hard and Extra:</p>
@@ -268,7 +268,7 @@ Gauge</h1>
 <td class="markdownTableBodyNone">below 50 %  </td><td class="markdownTableBodyRight">-5  </td><td class="markdownTableBodyRight">0.3  </td><td class="markdownTableBodyRight">2.0  </td><td class="markdownTableBodyRight">3.0  </td><td class="markdownTableBodyRight">0.1  </td></tr>
 </table>
 <p>These numbers are multiplied by 100 divided by the number of notes, so long songs move the gauge in smaller steps. Two ticks count as a tenth of a note there. The avatar changes gains, not losses, and sets the upper limit. AD-LIBs do not move the gauge. See <a class="el" href="class_score_state.html#a487481cdf24e580ef72b964cf948a373" title="Moves the gauge for a result.">ScoreState::AddGauge()</a>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
 Result</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -283,7 +283,7 @@ Result</h1>
 <td class="markdownTableBodyNone">Perfect  </td><td class="markdownTableBodyNone">Exactly 1,000,000 points  </td></tr>
 </table>
 <p>The rank follows from the points: 900,000 for the best, then 800,000, 700,000, 500,000 and 300,000. Two further goals are at 950,000 and 990,000. See <a class="el" href="result_8cpp.html#adb66d0d7c762c3359a41895f8bf203ee" title="The rank for a score, see the table at the top of this file.">RankOf()</a> and <a class="el" href="result_8cpp.html#adecf0619476ce57da67f6e3d19991723" title="Which of the goals above rank S a score reaches.">GoalOf()</a>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
 In the source</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">

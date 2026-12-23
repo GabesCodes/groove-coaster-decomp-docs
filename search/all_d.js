@@ -60,7 +60,7 @@ var searchData=
   ['entries_57',['entries',['../class_c_mw_profiler.html#a2aab96c1048cd34cecfe742c6a5147af',1,'CMwProfiler']]],
   ['entry_58',['entry',['../struct_owned_row.html#a4bf00e5bf8cb8eed2aa3ce2624e7a3ac',1,'OwnedRow::entry'],['../struct_record_row.html#a09b9f051776d35ca63f31ce9994a97de',1,'RecordRow::entry'],['../struct_region_row.html#accfee8ca13c075d246d780b48d009ce8',1,'RegionRow::entry'],['../struct_music_row.html#aa6d58bcf2ce2a616a8b2175667c6dc22',1,'MusicRow::entry']]],
   ['entrybonus_59',['EntryBonus',['../struct_entry_bonus.html',1,'']]],
-  ['enums_60',['Fields, types and enums',['../guide_style.html#autotoc_md37',1,'']]],
+  ['enums_60',['Fields, types and enums',['../guide_style.html#autotoc_md43',1,'']]],
   ['error_61',['Error',['../class_game_file.html#ac50fe97780513213221b6f70f4e21888',1,'GameFile']]],
   ['errorcodes_62',['errorCodes',['../class_c_app_mother.html#aa8200fe75645ded04dc8866c518b1705',1,'CAppMother']]],
   ['errors_63',['errors',['../class_c_app_mother.html#a5c3ced1a82019cc2fa5c0124a5774aa0',1,'CAppMother']]],

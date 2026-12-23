@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['5_20the_20game_3a_20cgametask_0',['5. The game: CGameTask',['../guide_game.html#autotoc_md19',1,'']]],
+  ['5_20the_20game_3a_20cgametask_0',['5. The game: CGameTask',['../guide_game.html#autotoc_md25',1,'']]],
 ["504bac_0", ["504bac 00504bac", ["../d3dx_8h.html#a33281dbafc56bde3369386f65dbe18a0", 1, ""]]],
 ["504bb2_1", ["504bb2 00504bb2", ["../d3dx_8h.html#ae3c546a6623519b668f33fe2b7c9f47e", 1, ""]]],
 ["504bb8_2", ["504bb8 00504bb8", ["../d3dx_8h.html#a0454974953e57ef7493a498aea8c2ad9", 1, ""]]],
