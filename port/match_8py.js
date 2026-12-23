@@ -1,0 +1,25 @@
+var match_8py =
+[
+    [ "match.Obj", "classmatch_1_1_obj.html", "classmatch_1_1_obj" ],
+    [ "match.World", "classmatch_1_1_world.html", "classmatch_1_1_world" ],
+    [ "match.Linked", "classmatch_1_1_linked.html", "classmatch_1_1_linked" ],
+    [ "match.Matcher", "classmatch_1_1_matcher.html", "classmatch_1_1_matcher" ],
+    [ "match.compile_all", "namespacematch.html#a395ff8310db890c804c6a743efc35251", null ],
+    [ "match.whole", "namespacematch.html#aa3828920bcdd4d4ffc7604733c063646", null ],
+    [ "match.stubs", "namespacematch.html#aa38afa8d6e065272be4d7ea4b470a89f", null ],
+    [ "match.annotations", "namespacematch.html#a1797ecaf8f8ae0847c6e46cf678cdc3f", null ],
+    [ "match.plain", "namespacematch.html#accef83e7306508cf14165b92fd4bb80a", null ],
+    [ "match.main", "namespacematch.html#a51af30a60f9f02777c6396b8247e356f", null ],
+    [ "match.KIT", "namespacematch.html#af5445087792b6bfeea282ab79bd023f6", null ],
+    [ "match.OUT", "namespacematch.html#abb23cdd36646ce67867806d67541a486", null ],
+    [ "match.SOURCES", "namespacematch.html#aeffd3a4ee6d7858776a359c4444e6b08", null ],
+    [ "match.FLAGS", "namespacematch.html#a6363f03eb75f32e3000ec6df62f3e08c", null ],
+    [ "match.SEPARATE", "namespacematch.html#acfb86205fc13f35a9040b0ba245b1445", null ],
+    [ "match.READER", "namespacematch.html#afd083a4bc12c477740cbab8dccc241bf", null ],
+    [ "match.NOTE", "namespacematch.html#a092ea72b5d9b5542bcafc9063e58a098", null ],
+    [ "match.EXCEPTIONS", "namespacematch.html#adbd8a36f9a9fd1056a8d0411bd638ac4", null ],
+    [ "match.RUNTIME", "namespacematch.html#a873553cca9a3c31bfcad56d7ff66caf1", null ],
+    [ "match.TABLE", "namespacematch.html#a6f6b878b33a1a2a620c7861eba8470a9", null ],
+    [ "match.TEMPLATES", "namespacematch.html#aae62136b2e66c7de7ab4fd83d4c73c08", null ],
+    [ "match.COUNTED", "namespacematch.html#a2d05692648dd40bec56cc1619da38ff0", null ]
+];

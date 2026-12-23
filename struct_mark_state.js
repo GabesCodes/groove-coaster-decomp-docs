@@ -1,0 +1,27 @@
+var struct_mark_state =
+[
+    [ "MarkState", "struct_mark_state.html#ae1550d21ec3e75521e78d64d67f4c6ce", null ],
+    [ "Init", "struct_mark_state.html#ae9a45f60c339fdb4b97de2661d485317", null ],
+    [ "Clear", "struct_mark_state.html#aa7bdcc73c1e1009def388ed967c8cea6", null ],
+    [ "IsDone", "struct_mark_state.html#a707b274254323638380360c424ca5307", null ],
+    [ "Miss", "struct_mark_state.html#a475dc5be7a0dbf13cbb9235fe6b6891e", null ],
+    [ "IsSaved", "struct_mark_state.html#a885196ad52a13a9a020378ff8ef07297", null ],
+    [ "IsSpent", "struct_mark_state.html#a957ae092fd2daa737992749a4c5bf17b", null ],
+    [ "IsResolved", "struct_mark_state.html#a955132cfdbb67dbe4f7029bad4518fa3", null ],
+    [ "HasHit", "struct_mark_state.html#a50286a0efa564b01e1b78758e31e9b0c", null ],
+    [ "SetChained", "struct_mark_state.html#ad8ff24545407ad1e6d22471cfdbd5d84", null ],
+    [ "SetSaved", "struct_mark_state.html#ad9a8f598422faef2a5a0c8356deccc62", null ],
+    [ "SetSpent", "struct_mark_state.html#a72681fc298c4e701572308e501a51fcf", null ],
+    [ "SetResolved", "struct_mark_state.html#ad117ae0243be49fdf63bb6ee38f250df", null ],
+    [ "SetFirstHit", "struct_mark_state.html#ad6c98828c8ce865e3a75b643cdb2e7f7", null ],
+    [ "finish", "struct_mark_state.html#ad9f61d912314c8a1d2174e9a63521d9f", null ],
+    [ "grade", "struct_mark_state.html#ac5ff56e595fed13550bb9842f55edf50", null ],
+    [ "placed", "struct_mark_state.html#aae345dd85407d55a32e36441e4cecf64", null ],
+    [ "position", "struct_mark_state.html#ab3fde4afe2d1f39281fd26065f338cf0", null ],
+    [ "sides", "struct_mark_state.html#a4ae4266854991e4c9993aa7fdc9390f2", null ],
+    [ "chained", "struct_mark_state.html#aa855fdacea53322af4edbc69915b58fc", null ],
+    [ "saved", "struct_mark_state.html#a15f4bdae698940c49db7cac98baa6cf6", null ],
+    [ "spent", "struct_mark_state.html#a589642cdf956a7b73d1e79003bd806ab", null ],
+    [ "resolved", "struct_mark_state.html#a261ff6b7802afbe273cdabf83f86877c", null ],
+    [ "firstHit", "struct_mark_state.html#a63461af15b686c0035d8cae3bb81cfd7", null ]
+];

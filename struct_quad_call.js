@@ -1,0 +1,25 @@
+var struct_quad_call =
+[
+    [ "[union].__unnamed0__", "union_quad_call_1_1_0funion_0e_8____unnamed0____.html", "union_quad_call_1_1_0funion_0e_8____unnamed0____" ],
+    [ "[union].__unnamed1__", "union_quad_call_1_1_0funion_0e_8____unnamed1____.html", "union_quad_call_1_1_0funion_0e_8____unnamed1____" ],
+    [ "QuadCall", "struct_quad_call.html#a1d5bd1beaa16bb3065d1965e72375169", null ],
+    [ "~QuadCall", "struct_quad_call.html#a2e1ee976a164e230e45ae1bfb7d0c245", null ],
+    [ "QuadCall", "struct_quad_call.html#a1d5bd1beaa16bb3065d1965e72375169", null ],
+    [ "~QuadCall", "struct_quad_call.html#a2e1ee976a164e230e45ae1bfb7d0c245", null ],
+    [ "QuadCall", "struct_quad_call.html#a1d5bd1beaa16bb3065d1965e72375169", null ],
+    [ "~QuadCall", "struct_quad_call.html#a2e1ee976a164e230e45ae1bfb7d0c245", null ],
+    [ "kind", "struct_quad_call.html#a025ebfb699afc233c9af8740c0884c2f", null ],
+    [ "place", "struct_quad_call.html#adad90a3009b77c7f44d27df107a586c3", null ],
+    [ "part", "struct_quad_call.html#a82903032224b354aa17e9c0b83a28938", null ],
+    [ "color", "struct_quad_call.html#aef99995951b34a16deb6209b0bb3af80", null ],
+    [ "texture", "struct_quad_call.html#a26b6fd5409dc206fa4ffe9161d8889c5", null ],
+    [ "unknown2C", "struct_quad_call.html#ab92b1068bb57b941dbd8eafb96224317", null ],
+    [ "matrix", "struct_quad_call.html#aba56f146d95059e1df122b79933f8de3", null ],
+    [ "add", "struct_quad_call.html#a87a55e8e522ff825c19a6c00e2651852", null ],
+    [ "clamp", "struct_quad_call.html#a5922cc74be01f2a3e479b9a154908c49", null ],
+    [ "color", "struct_quad_call.html#aef99995951b34a16deb6209b0bb3af80", null ],
+    [ "matrix", "struct_quad_call.html#aba56f146d95059e1df122b79933f8de3", null ],
+    [ "unknown70", "struct_quad_call.html#a5cb207dcbf3161f069fd25865320908e", null ],
+    [ "unknown74", "struct_quad_call.html#ad2364140059be982a951434d3700f5af", null ],
+    [ "unknown78", "struct_quad_call.html#a02c47389cde21d98232a2bf40cc7f033", null ]
+];

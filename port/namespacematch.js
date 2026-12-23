@@ -1,0 +1,25 @@
+var namespacematch =
+[
+    [ "Obj", "classmatch_1_1_obj.html", "classmatch_1_1_obj" ],
+    [ "World", "classmatch_1_1_world.html", "classmatch_1_1_world" ],
+    [ "Linked", "classmatch_1_1_linked.html", "classmatch_1_1_linked" ],
+    [ "Matcher", "classmatch_1_1_matcher.html", "classmatch_1_1_matcher" ],
+    [ "compile_all", "namespacematch.html#a395ff8310db890c804c6a743efc35251", null ],
+    [ "whole", "namespacematch.html#aa3828920bcdd4d4ffc7604733c063646", null ],
+    [ "stubs", "namespacematch.html#aa38afa8d6e065272be4d7ea4b470a89f", null ],
+    [ "annotations", "namespacematch.html#a1797ecaf8f8ae0847c6e46cf678cdc3f", null ],
+    [ "plain", "namespacematch.html#accef83e7306508cf14165b92fd4bb80a", null ],
+    [ "main", "namespacematch.html#a51af30a60f9f02777c6396b8247e356f", null ],
+    [ "KIT", "namespacematch.html#af5445087792b6bfeea282ab79bd023f6", null ],
+    [ "OUT", "namespacematch.html#abb23cdd36646ce67867806d67541a486", null ],
+    [ "SOURCES", "namespacematch.html#aeffd3a4ee6d7858776a359c4444e6b08", null ],
+    [ "FLAGS", "namespacematch.html#a6363f03eb75f32e3000ec6df62f3e08c", null ],
+    [ "SEPARATE", "namespacematch.html#acfb86205fc13f35a9040b0ba245b1445", null ],
+    [ "READER", "namespacematch.html#afd083a4bc12c477740cbab8dccc241bf", null ],
+    [ "NOTE", "namespacematch.html#a092ea72b5d9b5542bcafc9063e58a098", null ],
+    [ "EXCEPTIONS", "namespacematch.html#adbd8a36f9a9fd1056a8d0411bd638ac4", null ],
+    [ "RUNTIME", "namespacematch.html#a873553cca9a3c31bfcad56d7ff66caf1", null ],
+    [ "TABLE", "namespacematch.html#a6f6b878b33a1a2a620c7861eba8470a9", null ],
+    [ "TEMPLATES", "namespacematch.html#aae62136b2e66c7de7ab4fd83d4c73c08", null ],
+    [ "COUNTED", "namespacematch.html#a2d05692648dd40bec56cc1619da38ff0", null ]
+];

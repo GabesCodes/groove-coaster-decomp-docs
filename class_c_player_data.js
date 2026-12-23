@@ -1,0 +1,25 @@
+var class_c_player_data =
+[
+    [ "CPlayerData", "class_c_player_data.html#af08afdd06a54c32741f86e0caf101526", null ],
+    [ "~CPlayerData", "class_c_player_data.html#a97a2e385f88f491c8ec426f2b60ae070", null ],
+    [ "Clear", "class_c_player_data.html#a7063c19839c3379663d03241b63b7d9f", null ],
+    [ "FillFromSession", "class_c_player_data.html#a9178f91804898847de7f6b43e4cfe569", null ],
+    [ "SetName", "class_c_player_data.html#a7dbe4817e19de1cc90ae917b0cfb2647", null ],
+    [ "AvatarId", "class_c_player_data.html#a93b9c9f4d411d2b235c964e9081b31f5", null ],
+    [ "Name", "class_c_player_data.html#a83a99ec09d9ecc9c821870c2fc99e14a", null ],
+    [ "TitleId", "class_c_player_data.html#afdd9c1f015ef16783c4629c141d3773e", null ],
+    [ "SetAvatarId", "class_c_player_data.html#a2683caffa3f5f9bd977dfad233700ea3", null ],
+    [ "SetTitleId", "class_c_player_data.html#afd1d6db2a810e7d792fb65a63421fb9c", null ],
+    [ "SetThird", "class_c_player_data.html#a66541af3d7edce8e79ba3be3ef5b6de8", null ],
+    [ "ResultCount", "class_c_player_data.html#a0c5aed7bf6959e26777601a0955debb4", null ],
+    [ "ClearResults", "class_c_player_data.html#ac46d13ca3dea6b4031244a8f94e312db", null ],
+    [ "AddResult", "class_c_player_data.html#af9525869ca3f99e5fbf8b5107b3efeb6", null ],
+    [ "ReplaceLast", "class_c_player_data.html#a05c252474bddcf621efe158313cd5e56", null ],
+    [ "GetResult", "class_c_player_data.html#a5f5ac700cb0b2e528fdeb610c6105c9f", null ],
+    [ "GetLast", "class_c_player_data.html#aa95852de99a9008c7ad88f664eb25d19", null ],
+    [ "name", "class_c_player_data.html#a2f50b29266e4f4988cbd9c12dd30a904", null ],
+    [ "avatarId", "class_c_player_data.html#ae48450101d82d05c0e3a51199ee29921", null ],
+    [ "titleId", "class_c_player_data.html#a183922578ad4987349962ae6835e28f5", null ],
+    [ "unknown18", "class_c_player_data.html#a054082747987ae79a3dd1f89300a5945", null ],
+    [ "results", "class_c_player_data.html#ab5bb66430a63abe3890ffe78ea2a9aaa", null ]
+];

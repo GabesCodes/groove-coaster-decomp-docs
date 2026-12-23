@@ -1,0 +1,26 @@
+var class_g_w_text =
+[
+    [ "~GWText", "class_g_w_text.html#ae74056ad70f29270b1c8e0b173520289", null ],
+    [ "Release", "class_g_w_text.html#a2232f4cfdb35feeccd6b93759690720e", null ],
+    [ "Unknown08", "class_g_w_text.html#ae8e4c3652dd663b06693909b2052863c", null ],
+    [ "Unknown0C", "class_g_w_text.html#ad3706a724e4888daa32ffc3b1c982a74", null ],
+    [ "Unknown10", "class_g_w_text.html#a26817853b692f36efb779cbf74840cba", null ],
+    [ "SetText", "class_g_w_text.html#a71a17df90ee84b61745c0004c08ab3b6", null ],
+    [ "Unknown18", "class_g_w_text.html#a3da11b99a0f086ef934d17be20740acd", null ],
+    [ "Unknown1C", "class_g_w_text.html#aad117398be56b47c532269169dcf5473", null ],
+    [ "Unknown20", "class_g_w_text.html#a31f06d1007fee5c62a2486e8d6e4520b", null ],
+    [ "SetColor", "class_g_w_text.html#adca60b0bad3571fbcad9065b20d53a69", null ],
+    [ "Unknown28", "class_g_w_text.html#a777ff96a3174b108cd73b777521fa61a", null ],
+    [ "SetWidth", "class_g_w_text.html#a3b922d2f6575147c9d32372574c16b31", null ],
+    [ "Unknown30", "class_g_w_text.html#a868825a9799e46218a279d12d5fb9424", null ],
+    [ "SetHeight", "class_g_w_text.html#a5116e20d5be57b5774bd2191c56cf0d7", null ],
+    [ "Unknown38", "class_g_w_text.html#a86b7c67c74feb888d2fcbfcf13c60ff1", null ],
+    [ "Unknown3C", "class_g_w_text.html#a17c4762bcf7e4d1f4261fd581466ccb9", null ],
+    [ "Unknown40", "class_g_w_text.html#a4c96c60125afee00f3ca701578cc8574", null ],
+    [ "SetAlign", "class_g_w_text.html#a13c90bc4855206ccf2a46423a14b82a6", null ],
+    [ "Unknown48", "class_g_w_text.html#a159e5b697c735733e92a89dc2a8b69cf", null ],
+    [ "Unknown4C", "class_g_w_text.html#a00115ad6f2d4269f4857550fc01f9f61", null ],
+    [ "Unknown50", "class_g_w_text.html#a3c82c277376e23a8f5b6f0252534a26c", null ],
+    [ "Unknown54", "class_g_w_text.html#ad7121dedb9ebb21ea27e9ff56ba7db94", null ],
+    [ "SetRect", "class_g_w_text.html#a32a1993bb3ae4ced1d8cc9f5d68e8242", null ]
+];

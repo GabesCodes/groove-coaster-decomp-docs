@@ -1,0 +1,27 @@
+var structanonymous__namespace_02soft9_8cpp_03_1_1_state =
+[
+    [ "Stream", "structanonymous__namespace_02soft9_8cpp_03_1_1_state_1_1_stream.html", "structanonymous__namespace_02soft9_8cpp_03_1_1_state_1_1_stream" ],
+    [ "State", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a72509180be5a52d1e94cc634edddb7f7", null ],
+    [ "samplerAt", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#aa378470937c2b57fb557695c0df00514", null ],
+    [ "transformAt", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a592d907421476ad8c49f181ab3122e11", null ],
+    [ "render", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a7c914bb8ad4a867d2eb167803470a59c", null ],
+    [ "sampler", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a49e30cf0b0fe867729a7580ee070466f", null ],
+    [ "stage", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#afad6cecc26652011488c7eda45b202c6", null ],
+    [ "textures", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a8fa4f6a0a7f8b7d2f698b229ada1755a", null ],
+    [ "streams", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a9bbcfef3a62e9435f77f49b5a84035f9", null ],
+    [ "freq", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a6bb403288b1332fa0a12bac3e25945ef", null ],
+    [ "indices", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a494ebbd756d20ac9fb0553143951a7c6", null ],
+    [ "declaration", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#adf911ad13cdf48d36e75bb8734bf5f2f", null ],
+    [ "vs", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a338acadb55ee889eba7a4bd2e8a0dd1b", null ],
+    [ "ps", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a35880ca5f9680b238370800b73848592", null ],
+    [ "vsConstants", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a9371573cdf68e72ffb043384aa504a08", null ],
+    [ "psConstants", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a21d6c82b175311d06f99fb3affe950b8", null ],
+    [ "vsInts", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a7f97e0d630e92b44a51223dc62423e6a", null ],
+    [ "psInts", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a19e6d73bdaefebf772b4bad3289b838d", null ],
+    [ "vsBools", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a167e2732141405695fc7b142958f2a0a", null ],
+    [ "psBools", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a66556245894ab780d33c3d072c8717cf", null ],
+    [ "transforms", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#acbc48fe4781ca76042846190aa2a9a0f", null ],
+    [ "viewport", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a1b9705d6117fe356b471cbfdc7291ade", null ],
+    [ "scissor", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a7cf246f8e7a72900b8d1994073618e54", null ],
+    [ "material", "structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#ae6be4a919fc64e8271639714e5799bab", null ]
+];

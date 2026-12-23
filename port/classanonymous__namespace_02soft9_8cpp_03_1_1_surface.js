@@ -1,0 +1,26 @@
+var classanonymous__namespace_02soft9_8cpp_03_1_1_surface =
+[
+    [ "Surface", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#add2b0f449edf60313ba431cc81fd16b8", null ],
+    [ "AddRef", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#aac86380630f982b4b4c7665ad1073ac3", null ],
+    [ "Release", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#aea60a904bb0d8fb993e329e4dfdabcb9", null ],
+    [ "hold", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#acdab828770353ef6088629ddc6c4a765", null ],
+    [ "drop", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a77bfe72c0fbae1a87f8717700e21be61", null ],
+    [ "GetType", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a10296c05366c787397f491c731ab28db", null ],
+    [ "GetContainer", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a52a7aa6db45c5ef203d71cf4f88763c8", null ],
+    [ "GetDesc", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a0eac982d9cf1c2281d48c8179d6a6b26", null ],
+    [ "LockRect", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a9a4c0eee485e374d5882063311d8433e", null ],
+    [ "UnlockRect", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#ac3ce835fdcbc19ed5d604462ffd0ea56", null ],
+    [ "GetDC", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a7c92e49836ddf35aef697362f5d3f01e", null ],
+    [ "ReleaseDC", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a293429217ed7a6c94d5d9bf26d523eb7", null ],
+    [ "settle", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a568dd1d2c3558081f4607c25d72e19f9", null ],
+    [ "dc", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#af2ecb4c9250461e35ef33c23589ea0a4", null ],
+    [ "bitmap", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a9702860c423b4e63010394fbd0fb44df", null ],
+    [ "before", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a3027eb9c6d0c137deef5b238a1eb2785", null ],
+    [ "shown", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a1046bcc891d422ca8c4ba3176eb61bdd", null ],
+    [ "image", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a120c104dc1f31251f68013816ef28609", null ],
+    [ "usage", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#afe5bc883bf53631516664802b5af5417", null ],
+    [ "pool", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a37740799c8f51fb3b99d1936abaf23b8", null ],
+    [ "lockable", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a00466af1317af19e64d1d14f49a47f8c", null ],
+    [ "parent", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a01e7fd94ff745a85c6ce8ed884327d7f", null ],
+    [ "locked", "classanonymous__namespace_02soft9_8cpp_03_1_1_surface.html#a12fdab2b88b5e5b1e05007674a26e3ba", null ]
+];
