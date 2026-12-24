@@ -81,19 +81,19 @@ var NAVTREEINDEX =
 "common2d_8cpp.html#a1145e279a6b2427192edaa83fa88200c",
 "custom_8cpp.html#aa90b5670e9a30cece8acc6cf1377211b",
 "drawlist_8cpp.html#a26245770cf7271d8fdf7465244d3d592",
-"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a68d2cceb071f30c4b3ffbefdf0499137",
-"panel_8cpp.html#a4f4ef1b17202882ec15d08293e110f51",
-"scenery_8cpp.html#a42b4e206dbc408adf8ba2c4e7cde8563",
-"selectmusic_8cpp.html#aa925346a008af50f3f4fd772451e4381",
-"sound_8cpp.html#ae1cbe3e0036c533e9796a5ddb7762ac1",
-"struct_back_vertex.html",
-"struct_exp_config.html#a9f1f4116f51da876a74c5972d4e815c4",
-"struct_judge_config.html#aee43bdd48d7f870f42ff6dc842c89f81",
-"struct_movie_files.html#a9a859a0003d0017800b6b603dc012893",
-"struct_prop.html#aabadc5434c17a61c910341af67366259",
-"struct_screen_place.html",
-"struct_test_config.html",
-"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003faa16660a9b48a98f5daa0e1d0a8838887"
+"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a5eced1b61300568bf3ad61ebe3d7b3d8",
+"panel_8cpp.html#a45374f2a3ca75f222a72204a52b66cf6",
+"scenery_8cpp.html",
+"selectmusic_8cpp.html#aa8e4cca2f82a985a344ab3ba10b70d83",
+"sound_8cpp.html#adc01968bcac777574f1cf0db6cf06577",
+"struct_back_key.html#ab9898a9fafb97bb2dabf0c74936217dc",
+"struct_exp_config.html#a9e70344614b7c27ffa52563989c1515d",
+"struct_judge_config.html#aeb1d6379d2cffd665a75f8332d19fa7a",
+"struct_movie_files.html",
+"struct_prop.html#aa62052a5a9a35dae26c787716d3803ac",
+"struct_score_rule.html#ae035111cea447b1d59f8661f1194835d",
+"struct_task_place.html#ae9f3b82e8aed544dad14a58b777c1f45",
+"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa9e1858b1e4921ffee9b034b980b0e0b8"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

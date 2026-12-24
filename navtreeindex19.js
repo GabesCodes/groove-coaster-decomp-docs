@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"scenery_8cpp.html":[9,0,74],
 "scenery_8cpp.html#a42b4e206dbc408adf8ba2c4e7cde8563":[9,0,74,3],
 "scenery_8cpp.html#a5a69f189ea022382a4ace86c99241779":[9,0,74,0],
 "scenery_8cpp.html#a8bf72e2d59d8622f9965919f55166c80":[9,0,74,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "selectmusic_8cpp.html#aa64bfb00263ed1602a91ad65c9ca3e93":[9,0,79,58],
 "selectmusic_8cpp.html#aa65d462e61a2412b48c06b3184fb1da4":[9,0,79,117],
 "selectmusic_8cpp.html#aa7c251d6de5417421a6296036f4197a8":[9,0,79,104],
-"selectmusic_8cpp.html#aa7d85eded70b4fcb1fe4a4939c256f1a":[9,0,79,40],
-"selectmusic_8cpp.html#aa8e4cca2f82a985a344ab3ba10b70d83":[9,0,79,28]
+"selectmusic_8cpp.html#aa7d85eded70b4fcb1fe4a4939c256f1a":[9,0,79,40]
 };

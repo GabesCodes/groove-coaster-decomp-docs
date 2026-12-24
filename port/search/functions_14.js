@@ -37,10 +37,11 @@ var searchData=
   ['tracetune_34',['traceTune',['../namespaceflow.html#a3a5e97253be5413eaaf80cee74ef334a',1,'flow']]],
   ['transform_35',['transform',['../classanonymous__namespace_02soft9_8cpp_03_1_1_device.html#a6ca0f1709be5f7df96dd3b83b4cf7d52',1,'anonymous_namespace{soft9.cpp}::Device']]],
   ['transformat_36',['transformAt',['../structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a592d907421476ad8c49f181ab3122e11',1,'anonymous_namespace{soft9.cpp}::State']]],
-  ['translation_37',['Translation',['../trace__difficulty_8cpp.html#a05e7177124a4302adb643039b37e4c21',1,'Translation(float x, float y, float z):&#160;trace_difficulty.cpp'],['../movies_8cpp.html#a05e7177124a4302adb643039b37e4c21',1,'Translation(float x, float y, float z):&#160;movies.cpp']]],
-  ['tree_38',['tree',['../classanim__original_1_1_original_player.html#a016657048a5130730f95cb1dad3530ad',1,'anim_original.OriginalPlayer.tree()'],['../trace__movie_8cpp.html#ae71362761df89defa4e578b5d2f470a8',1,'tree(anim::Clip &amp;clip, int level):&#160;trace_movie.cpp'],['../anim__view_8cpp.html#af31cc386ebb382624422fa54e4c16600',1,'tree(const anim::Instance &amp;i, int level):&#160;anim_view.cpp']]],
-  ['triangle_39',['triangle',['../structanonymous__namespace_02soft9_8cpp_03_1_1_painter.html#aa9dc4af1d3dc3678ce8e21278666a7d7',1,'anonymous_namespace{soft9.cpp}::Painter::triangle()'],['../classanonymous__namespace_02soft9_8cpp_03_1_1_device.html#ae76c7e1b9abfe2a087ce3935e0ba01c1',1,'anonymous_namespace{soft9.cpp}::Device::triangle()']]],
-  ['triangles_40',['triangles',['../classanim__original_1_1_original_player.html#a74d6a6da414674f54b96e3e448bbc475',1,'anim_original::OriginalPlayer']]],
-  ['trophyrewards_41',['TrophyRewards',['../trace__credit_8cpp.html#ad43cd5ea6968015532aeba39d0a57851',1,'trace_credit.cpp']]],
-  ['types_42',['types',['../namespacedocs.html#a9dc50c6744e6afc1c3926ea7040c93c5',1,'docs']]]
+  ['translated_37',['translated',['../namespacedocs.html#a2b5a0ef98663e3b2cd54143a357f83d8',1,'docs']]],
+  ['translation_38',['Translation',['../trace__difficulty_8cpp.html#a05e7177124a4302adb643039b37e4c21',1,'Translation(float x, float y, float z):&#160;trace_difficulty.cpp'],['../movies_8cpp.html#a05e7177124a4302adb643039b37e4c21',1,'Translation(float x, float y, float z):&#160;movies.cpp']]],
+  ['tree_39',['tree',['../classanim__original_1_1_original_player.html#a016657048a5130730f95cb1dad3530ad',1,'anim_original.OriginalPlayer.tree()'],['../trace__movie_8cpp.html#ae71362761df89defa4e578b5d2f470a8',1,'tree(anim::Clip &amp;clip, int level):&#160;trace_movie.cpp'],['../anim__view_8cpp.html#af31cc386ebb382624422fa54e4c16600',1,'tree(const anim::Instance &amp;i, int level):&#160;anim_view.cpp']]],
+  ['triangle_40',['triangle',['../structanonymous__namespace_02soft9_8cpp_03_1_1_painter.html#aa9dc4af1d3dc3678ce8e21278666a7d7',1,'anonymous_namespace{soft9.cpp}::Painter::triangle()'],['../classanonymous__namespace_02soft9_8cpp_03_1_1_device.html#ae76c7e1b9abfe2a087ce3935e0ba01c1',1,'anonymous_namespace{soft9.cpp}::Device::triangle()']]],
+  ['triangles_41',['triangles',['../classanim__original_1_1_original_player.html#a74d6a6da414674f54b96e3e448bbc475',1,'anim_original::OriginalPlayer']]],
+  ['trophyrewards_42',['TrophyRewards',['../trace__credit_8cpp.html#ad43cd5ea6968015532aeba39d0a57851',1,'trace_credit.cpp']]],
+  ['types_43',['types',['../namespacedocs.html#a9dc50c6744e6afc1c3926ea7040c93c5',1,'docs']]]
 ];

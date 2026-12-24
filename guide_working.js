@@ -7,7 +7,8 @@ var guide_working =
       [ "Fields, types and enums", "guide_style.html#autotoc_md43", null ],
       [ "Words", "guide_style.html#autotoc_md44", null ],
       [ "Code that is not decompiled", "guide_style.html#autotoc_md45", null ],
-      [ "Check it", "guide_style.html#autotoc_md46", null ]
+      [ "The pages in Japanese", "guide_style.html#autotoc_md46", null ],
+      [ "Check it", "guide_style.html#autotoc_md47", null ]
     ] ],
     [ "Documentation progress", "coverage.html", null ]
 ];

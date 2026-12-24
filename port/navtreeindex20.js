@@ -1,5 +1,13 @@
 var NAVTREEINDEX20 =
 {
+"structanim_1_1_symbol.html#add5ddae0085e76e2a36d5de5ad5d75ed":[3,0,1,28,1],
+"structanim_1_1_symbol.html#add5ddae0085e76e2a36d5de5ad5d75ed":[4,0,0,28,1],
+"structanim_1_1_symbol.html#af65be3c472653ec59b31943b0ca3d6d6":[3,0,1,28,3],
+"structanim_1_1_symbol.html#af65be3c472653ec59b31943b0ca3d6d6":[4,0,0,28,3],
+"structanim_1_1_text_layer.html":[3,0,1,29],
+"structanim_1_1_text_layer.html":[4,0,0,29],
+"structanim_1_1_text_layer.html#a1668f443049ac9400782584d83f500a0":[3,0,1,29,1],
+"structanim_1_1_text_layer.html#a1668f443049ac9400782584d83f500a0":[4,0,0,29,1],
 "structanim_1_1_text_layer.html#a1a4c86642284a3cf1c14e7d51383fcdf":[3,0,1,29,3],
 "structanim_1_1_text_layer.html#a1a4c86642284a3cf1c14e7d51383fcdf":[4,0,0,29,3],
 "structanim_1_1_text_layer.html#a284f20f7d99182737b57b30b05b7daf7":[3,0,1,29,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX20 =
 "structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#a9467ef8f760e354f16279d1315c287b1":[3,0,3,3,4],
 "structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#a9467ef8f760e354f16279d1315c287b1":[4,0,2,3,4],
 "structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#aa60f962301f8bdd3b1dc62732dba9bad":[3,0,3,3,2],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#aa60f962301f8bdd3b1dc62732dba9bad":[4,0,2,3,2],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#abe23e3cbbb256c75f3a8401b25d8c051":[3,0,3,3,0],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#abe23e3cbbb256c75f3a8401b25d8c051":[4,0,2,3,0],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html":[3,0,3,0],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html":[4,0,2,0],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html#a745d871496370abb73be782bee549658":[3,0,3,0,5],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html#a745d871496370abb73be782bee549658":[4,0,2,0,5],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html#a850f0b43f813bf9dbbd6bcaa4ba5d9a2":[3,0,3,0,4],
-"structanonymous__namespace_02fake__pads_8cpp_03_1_1_pad.html#a850f0b43f813bf9dbbd6bcaa4ba5d9a2":[4,0,2,0,4]
+"structanonymous__namespace_02fake__pads_8cpp_03_1_1_input.html#aa60f962301f8bdd3b1dc62732dba9bad":[4,0,2,3,2]
 };

@@ -4,7 +4,7 @@ var searchData=
   ['a_20function_20is_20described_1',['How a function is described',['../guide_style.html#autotoc_md42',1,'']]],
   ['a_20note_2',['The window of a note',['../guide_judging.html#autotoc_md31',1,'']]],
   ['a_20screen_3',['A screen',['../guide_game.html#autotoc_md20',1,'']]],
-  ['a_20script_20runs_4',['How a script runs',['../task_8h.html#autotoc_md48',1,'']]],
+  ['a_20script_20runs_4',['How a script runs',['../task_8h.html#autotoc_md49',1,'']]],
   ['addresses_5',['Original addresses',['../addresses.html',1,'']]],
   ['and_20build_20it_6',['2. Get the source and build it',['../guide_setup.html#autotoc_md6',1,'']]],
   ['and_20enums_7',['Fields, types and enums',['../guide_style.html#autotoc_md43',1,'']]],

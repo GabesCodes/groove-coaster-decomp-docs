@@ -3,7 +3,7 @@ var searchData=
   ['scoring_0',['Judging and scoring',['../guide_judging.html',1,'guide_gameplay']]],
   ['screen_1',['A screen',['../guide_game.html#autotoc_md20',1,'']]],
   ['screen_3a_20cstarttask_2',['4. Start screen: CStartTask',['../guide_game.html#autotoc_md24',1,'']]],
-  ['script_20runs_3',['How a script runs',['../task_8h.html#autotoc_md48',1,'']]],
+  ['script_20runs_3',['How a script runs',['../task_8h.html#autotoc_md49',1,'']]],
   ['setup_4',['Setup',['../guide_setup.html',1,'']]],
   ['something_20is_20wrong_5',['When something is wrong',['../guide_gamefiles.html#autotoc_md16',1,'']]],
   ['song_3a_20cgamemaintask_6',['6. One song: CGameMainTask',['../guide_game.html#autotoc_md26',1,'']]],

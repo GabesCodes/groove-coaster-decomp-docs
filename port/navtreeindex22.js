@@ -1,5 +1,13 @@
 var NAVTREEINDEX22 =
 {
+"structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#adfade9a053f989a5452f443fc592ddc1":[3,0,10,0,5],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#adfade9a053f989a5452f443fc592ddc1":[4,0,8,0,5],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#aea1d33d5bdfd4937f1c2760a14c8db02":[3,0,10,0,10],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#aea1d33d5bdfd4937f1c2760a14c8db02":[4,0,8,0,10],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_lods.html":[3,0,10,5],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_lods.html":[4,0,8,5],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_lods.html#aa6f14d04b67e2fa70ee742bc12503606":[3,0,10,5,0],
+"structanonymous__namespace_02soft9_8cpp_03_1_1_lods.html#aa6f14d04b67e2fa70ee742bc12503606":[4,0,8,5,0],
 "structanonymous__namespace_02soft9_8cpp_03_1_1_machine.html":[3,0,10,6],
 "structanonymous__namespace_02soft9_8cpp_03_1_1_machine.html":[4,0,8,6],
 "structanonymous__namespace_02soft9_8cpp_03_1_1_machine.html#a0b6d4ff128f3f0295b56adc988a6ac92":[3,0,10,6,18],
@@ -241,13 +249,5 @@ var NAVTREEINDEX22 =
 "structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#aa8545e2e7e2ea6eea360027a0f22a951":[3,0,10,7,3],
 "structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#aa8545e2e7e2ea6eea360027a0f22a951":[4,0,8,7,3],
 "structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#ab9f75b7f69ff7aae96ef94f1bb371911":[3,0,10,7,7],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#ab9f75b7f69ff7aae96ef94f1bb371911":[4,0,8,7,7],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#ad7bd95e3cc6758b8a64591a1641ef075":[3,0,10,7,1],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#ad7bd95e3cc6758b8a64591a1641ef075":[4,0,8,7,1],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html":[3,0,10,23],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html":[4,0,8,23],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a167e2732141405695fc7b142958f2a0a":[3,0,10,23,18],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a167e2732141405695fc7b142958f2a0a":[4,0,8,23,18],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a19e6d73bdaefebf772b4bad3289b838d":[3,0,10,23,17],
-"structanonymous__namespace_02soft9_8cpp_03_1_1_state.html#a19e6d73bdaefebf772b4bad3289b838d":[4,0,8,23,17]
+"structanonymous__namespace_02soft9_8cpp_03_1_1_stage.html#ab9f75b7f69ff7aae96ef94f1bb371911":[4,0,8,7,7]
 };

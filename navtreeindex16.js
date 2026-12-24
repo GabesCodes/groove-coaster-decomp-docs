@@ -200,6 +200,7 @@ var NAVTREEINDEX16 =
 "guide_style.html#autotoc_md44":[6,0,4],
 "guide_style.html#autotoc_md45":[6,0,5],
 "guide_style.html#autotoc_md46":[6,0,6],
+"guide_style.html#autotoc_md47":[6,0,7],
 "guide_working.html":[6],
 "hierarchy.html":[8,1],
 "hud_8cpp.html":[9,0,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a349d263c812e5dd36de92ee16e46713f":[9,0,42,5,18],
 "input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a4281a8c4760b664a14c8411265594952":[9,0,42,5,19],
 "input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a5ab914d315e656ea7379778f9fd7d233":[9,0,42,5,12],
-"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a5b080765d682defcffe00c1f4f7daf21":[9,0,42,5,16],
-"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a5eced1b61300568bf3ad61ebe3d7b3d8":[9,0,42,5,20]
+"input_8h.html#af261ae4c77ec7cfe43f032003d8d9004a5b080765d682defcffe00c1f4f7daf21":[9,0,42,5,16]
 };

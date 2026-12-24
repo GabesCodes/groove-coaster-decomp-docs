@@ -28,9 +28,10 @@ var searchData=
   ['buckets_25',['buckets',['../namespaceslots.html#a575445e494cd36f1d2efb6d9a0ed7483',1,'slots']]],
   ['buffer_26',['Buffer',['../classanonymous__namespace_02soft9_8cpp_03_1_1_buffer.html#a32432ab3c239ec27502f14839e63320a',1,'anonymous_namespace{soft9.cpp}::Buffer']]],
   ['build_27',['build',['../namespacetest__movies.html#a3928875ef0ceb18a51c1061be3eb3a00',1,'test_movies.build()'],['../namespacedocs.html#a3928875ef0ceb18a51c1061be3eb3a00',1,'docs.build()'],['../namespacefunctions.html#a1165f2781f9708792ad822ef1f158c2b',1,'functions.build()'],['../namespaceanonymous__namespace_02mapper_8cpp_03.html#aae0b3dcf267ddf2b736b96cc5996654d',1,'anonymous_namespace{mapper.cpp}::build()']]],
-  ['build_5frest_28',['build_rest',['../namespacedocs.html#a43f5e84ce9f9bf598ed46effaf7eb848',1,'docs']]],
-  ['buildactionmap_29',['BuildActionMap',['../structanonymous__namespace_02fake__pads_8cpp_03_1_1_device.html#ab308af38b23bb6166ee6bce551f5b394',1,'anonymous_namespace{fake_pads.cpp}::Device']]],
-  ['buttonname_30',['buttonName',['../namespacemapper.html#a9d24d07f43d36b40f294c97ae20bff6e',1,'mapper']]],
-  ['byte_31',['byte',['../classtest__select_1_1_original.html#affedda86b11eb7c8cb83bcc3f2d46fde',1,'test_select::Original']]],
-  ['bytes_32',['bytes',['../structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#ab0c7b5552b2989bdffb5cfe8a86baea3',1,'anonymous_namespace{soft9.cpp}::Image::bytes()'],['../classtest__mapper_1_1_pad.html#acb15d1457eccaf0ab53e03f713b8b261',1,'test_mapper.Pad.bytes()'],['../classimage_1_1_image.html#a97a15c0871f1b5cb1fc8e453edbeb06f',1,'image.Image.bytes()'],['../namespaceanonymous__namespace_02trace__stage_8cpp_03.html#a8b93d219eafa6162c90d5f34242db39e',1,'anonymous_namespace{trace_stage.cpp}::bytes()']]]
+  ['build_5fjapanese_28',['build_japanese',['../namespacedocs.html#af6e533d9831e95030c3a93455e0e3806',1,'docs']]],
+  ['build_5frest_29',['build_rest',['../namespacedocs.html#a43f5e84ce9f9bf598ed46effaf7eb848',1,'docs']]],
+  ['buildactionmap_30',['BuildActionMap',['../structanonymous__namespace_02fake__pads_8cpp_03_1_1_device.html#ab308af38b23bb6166ee6bce551f5b394',1,'anonymous_namespace{fake_pads.cpp}::Device']]],
+  ['buttonname_31',['buttonName',['../namespacemapper.html#a9d24d07f43d36b40f294c97ae20bff6e',1,'mapper']]],
+  ['byte_32',['byte',['../classtest__select_1_1_original.html#affedda86b11eb7c8cb83bcc3f2d46fde',1,'test_select::Original']]],
+  ['bytes_33',['bytes',['../structanonymous__namespace_02soft9_8cpp_03_1_1_image.html#ab0c7b5552b2989bdffb5cfe8a86baea3',1,'anonymous_namespace{soft9.cpp}::Image::bytes()'],['../classtest__mapper_1_1_pad.html#acb15d1457eccaf0ab53e03f713b8b261',1,'test_mapper.Pad.bytes()'],['../classimage_1_1_image.html#a97a15c0871f1b5cb1fc8e453edbeb06f',1,'image.Image.bytes()'],['../namespaceanonymous__namespace_02trace__stage_8cpp_03.html#a8b93d219eafa6162c90d5f34242db39e',1,'anonymous_namespace{trace_stage.cpp}::bytes()']]]
 ];

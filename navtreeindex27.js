@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"struct_score_rule.html#ae035111cea447b1d59f8661f1194835d":[8,0,331,9],
 "struct_screen_place.html":[8,0,333],
 "struct_screen_place.html#a4a3feb7ee92dd4fcfc6022fcf68b4e86":[8,0,333,1],
 "struct_screen_place.html#a9945c7e9cc2cb7275167f4ef8812d142":[8,0,333,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "struct_task_place.html#abe08b9df4e72d803383ac3e5ff962989":[8,0,379,5],
 "struct_task_place.html#ad32fa13bf15000c885ab2f40c8164898":[8,0,379,1],
 "struct_task_place.html#ae444c0f08071b1960d7103a3754328c7":[8,0,379,2],
-"struct_task_place.html#ae4a66ee1ad560f20217ea6e57add9631":[8,0,379,3],
-"struct_task_place.html#ae9f3b82e8aed544dad14a58b777c1f45":[8,0,379,0]
+"struct_task_place.html#ae4a66ee1ad560f20217ea6e57add9631":[8,0,379,3]
 };

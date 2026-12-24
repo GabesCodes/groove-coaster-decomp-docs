@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"struct_task_place.html#ae9f3b82e8aed544dad14a58b777c1f45":[8,0,379,0],
 "struct_test_config.html":[8,0,380],
 "struct_test_config.html#a0eb5cdf4605a3f7427469f7a9c742ff6":[8,0,380,5],
 "struct_test_config.html#a12a7f669289798811b95f9a91f59e6c6":[8,0,380,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa77542f06c853ebf7af5712a843fc6faa":[9,0,106,16,9],
 "task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa7b4b6e65980c00a406fcdc2bf6bd15da":[9,0,106,16,4],
 "task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa8003078175e3ab3d53911f270084c2f9":[9,0,106,16,7],
-"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa8dafc843dbf4b526a266cc7181e2c268":[9,0,106,16,41],
-"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa9e1858b1e4921ffee9b034b980b0e0b8":[9,0,106,16,3]
+"task_8h.html#aa30f4fb24b384ed4b9e709093b2a003fa8dafc843dbf4b526a266cc7181e2c268":[9,0,106,16,41]
 };

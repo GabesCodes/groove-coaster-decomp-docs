@@ -111,7 +111,7 @@ var searchData=
   ['chartrecord_108',['ChartRecord',['../class_c_nesys_comm_task.html#a9824a07ad5806ca3c20925c0e639bfeb',1,'CNesysCommTask']]],
   ['cheatcoins_109',['cheatCoins',['../struct_test_config.html#a4d940384662c81cfddf00995a38d77c4',1,'TestConfig']]],
   ['check_110',['CHECK',['../panel_8cpp.html#a763ffd798508592c5092ac77daa5a659',1,'panel.cpp']]],
-  ['check_20it_111',['Check it',['../guide_style.html#autotoc_md46',1,'']]],
+  ['check_20it_111',['Check it',['../guide_style.html#autotoc_md47',1,'']]],
   ['check_20your_20version_112',['Check your version',['../guide_gamefiles.html#autotoc_md14',1,'']]],
   ['checkdevice_113',['CheckDevice',['../demoloop_8cpp.html#a22cc25c040137a4215e62872fa562f76',1,'CheckDevice():&#160;demoloop.cpp'],['../tune_8h.html#a22cc25c040137a4215e62872fa562f76',1,'CheckDevice():&#160;tune.h']]],
   ['checkdevice_114',['checkDevice',['../struct_judge_config.html#ab8cba722313fb92bd64cbbd2cf3329ef',1,'JudgeConfig']]],

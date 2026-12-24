@@ -1,0 +1,328 @@
+<!-- HTML header for doxygen 1.18.0-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Groove Coaster 4MAX: 判定とスコア</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="site.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript">DoxygenAwesomeDarkModeToggle.init()</script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript">DoxygenAwesomeFragmentCopyButton.init()</script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript">DoxygenAwesomeParagraphLink.init()</script>
+<script type="text/javascript" src="doxygen-awesome-interactive-toc.js"></script>
+<script type="text/javascript">DoxygenAwesomeInteractiveToc.init()</script>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Groove Coaster 4MAX<span id="projectnumber">&#160;4.71</span>
+   </div>
+   <div id="projectbrief">デコンパイルしたソースコード</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+<div id="languages"><a href="../guide_judging.html" lang="en">English</a><a href="guide_judging.html" lang="ja" aria-current="true">日本語</a></div></div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('guide_judging.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">判定とスコア </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_ja__judging"></a></p>
+<p>押したボタンを結果に変えるのは、2 つのクラスです。<a class="elRef" href="../class_judge.html" title="Judge">Judge</a> は、それぞれのターゲットに<b>何が起きたか</b>を決めます。<a class="elRef" href="../class_score_state.html" title="ScoreState">ScoreState</a> は、それに<b>どれだけの価値があるか</b>を決めます。このページでは、実際のゲームに入っている値を使って両方を説明します。細かいことは <span class="tt"><a class="elRef" href="../judge_8h.html">judge.h</a></span> にあります。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
+時計</h1>
+<p><a class="elRef" href="../class_c_tune_game_manager.html#acdff237cca0cc68d647813f778601847" title="CTuneGameManager::UpdateFeedback">CTuneGameManager::UpdateFeedback()</a> は、1 フレームに 1 度、つまり曲の 1 秒につき 60 回、<a class="elRef" href="../class_judge.html#ac57038fa4926f829aa9028900c977c3f" title="Judge::Update">Judge::Update()</a> と <a class="elRef" href="../class_score_state.html#a21bf15cf1d08b70b09fa6fa1803ce038" title="ScoreState::Update">ScoreState::Update()</a> をこの順で呼びます。時刻は常に <span class="tt">frame * 1000 / 60</span> で、ミリ秒未満は切り捨てです。画面が描かれる速さは、スコアに影響しません。</p>
+<p>判定側は、これに入力の補正（<span class="tt">system.cfg</span> の <span class="tt">JudgTimeOffset</span> と曲ごとの値。どちらも 0）を足し、その結果を<b>判定時刻</b>と呼びます。<span class="tt"><a class="elRef" href="../judge_8h.html">judge.h</a></span> に出てくる時刻は、すべてこれです。</p>
+<p>元のコードも復元したコードも、x87 演算装置を 24 ビットの精度で使って計算します。Direct3D がそう設定するからです。別の設定では、スコアの下のほうの桁が変わることがあります。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+ターゲット</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">種類  </th><th class="markdownTableHeadNone">画面の表示  </th><th class="markdownTableHeadNone">操作  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a70f9ae2c2263deb196bdbc1190a825af" title="MARK_TAP">MARK_TAP</a>  </td><td class="markdownTableBodyNone">HIT  </td><td class="markdownTableBodyNone">どちらかの大きなボタンを押す  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a2488468ae68ea653443dd88dd7af1d01" title="MARK_CRITICAL">MARK_CRITICAL</a>  </td><td class="markdownTableBodyNone">CRITICAL  </td><td class="markdownTableBodyNone">両方を押す。ずれは最大で約 66 ms まで  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a9f00d3a517cccb60da0b03dea0ada71d" title="MARK_SLIDE">MARK_SLIDE</a>  </td><td class="markdownTableBodyNone">SLIDE  </td><td class="markdownTableBodyNone">どちらかのスティックを、表示された方向に倒す。同時に 2 つあるときは 1 つずつ倒す  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a81326139adbe9650576691f7c488679e" title="MARK_HOLD">MARK_HOLD</a>  </td><td class="markdownTableBodyNone">HOLD  </td><td class="markdownTableBodyNone">どちらかのボタンを押して、そのまま押し続ける  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a1718ccd06323ec39f7502072a4b3f96f" title="MARK_DUAL_HOLD">MARK_DUAL_HOLD</a>  </td><td class="markdownTableBodyNone">DUAL HOLD  </td><td class="markdownTableBodyNone">同じことを両方のボタンでする  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a96c4e999e5018a6b7114bbe54793571d" title="MARK_SLIDE_HOLD">MARK_SLIDE_HOLD</a>  </td><td class="markdownTableBodyNone">SLIDE HOLD  </td><td class="markdownTableBodyNone">スティックを倒して、その方向のまま保つ  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82aa15a0336fcb7f521fde8dd7c9bfaae6a" title="MARK_BEAT">MARK_BEAT</a>  </td><td class="markdownTableBodyNone">BEAT  </td><td class="markdownTableBodyNone">何度も連打する。間隔は最大 200 ms  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82a1c3b830bb2fcb000b9059abc28d024be" title="MARK_SCRATCH">MARK_SCRATCH</a>  </td><td class="markdownTableBodyNone">SCRATCH  </td><td class="markdownTableBodyNone">スティックの方向を何度も変える。間隔は最大 250 ms  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="elRef" href="../note_8h.html#a2e310726cda1b2329e1d5938860cac82ac764fc8c671c284de92fe5d16b2430f2" title="MARK_MERRY">MARK_MERRY</a>  </td><td class="markdownTableBodyNone">（スピン）  </td><td class="markdownTableBodyNone">続けて何度も押す。1 回ずつタップと同じように判定される  </td></tr>
+</table>
+<p><b>AD-LIB</b> は、隠れたタップです。成功すると得点とチェインが増えます。逃しても何も失いません。</p>
+<dl class="section user"><dt>確かでないこと</dt><dd>「DUAL HOLD」と「スピン」という呼び名は、プログラムから取ったものではありません。ほかの名前は <span class="tt">item.dat</span> にあるアイテムの説明文に出てきます。</dd></dl>
+<p>アイテムによっては、曲が始まる前にターゲットが変わります。<a class="elRef" href="../class_stage_data.html#ac396ee2c333ffbddd00a2edee4f3fd40" title="StageData::Prepare">StageData::Prepare()</a> をご覧ください。EASY TARGET は、スライドをタップに、長さのあるターゲットをホールドに変えます。ONE HAND は、クリティカルをタップに、デュアルホールドをホールドに変えます。元の種類は <a class="elRef" href="../struct_note.html#ab8aeda57d7d5dbe6080b37ad6d90c9ef" title="Note::originalKind">Note::originalKind</a> に残ります。得点は、何も変わらなかったものとして割り振られるからです。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
+1 つのターゲットの受付時間</h1>
+<div class="fragment"><div class="line">      earlyStart      early          time          late        lateEnd</div>
+<div class="line">───────────┼────────────┼──────────────┼─────────────┼────────────┼────► ms</div>
+<div class="line">    (A)    │    (B)     │            (C)             │    (D)     │</div>
+</div><!-- fragment --><ul>
+<li><b>(A)</b> <span class="tt">earlyStart</span> より前では、ターゲットは反応しません。</li>
+<li><b>(B)</b> <span class="tt">earlyStart</span> から <span class="tt">early</span> までに押すと、早すぎます。そのターゲットは MISS として終わります。<span class="tt">earlyStart</span> は、ターゲットの 0.45 拍前です。長さのあるターゲットにはこの区間がなく、テンポの速い曲ではほかのターゲットでもなくなります。</li>
+<li><b>(C)</b> <span class="tt">early</span> から <span class="tt">late</span> までの間に押すと、判定が付きます。</li>
+<li><b>(D)</b> <span class="tt">late</span> を過ぎると、押さなくても MISS になります。</li>
+<li><span class="tt">lateEnd</span> は、ヒット音だけに関係します。</li>
+</ul>
+<p><span class="tt">early</span> と <span class="tt">late</span> は、ターゲットの時刻から前後に同じだけ離れています。幅は難易度で決まります。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">難易度  </th><th class="markdownTableHeadRight">受付時間  </th><th class="markdownTableHeadRight">GREAT  </th><th class="markdownTableHeadRight">COOL  </th><th class="markdownTableHeadRight">GOOD  </th><th class="markdownTableHeadRight">スライド  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">SIMPLE  </td><td class="markdownTableBodyRight">±202 ms  </td><td class="markdownTableBodyRight">50.5 未満  </td><td class="markdownTableBodyRight">101 未満  </td><td class="markdownTableBodyRight">202 未満  </td><td class="markdownTableBodyRight">±236 ms  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">NORMAL  </td><td class="markdownTableBodyRight">±168 ms  </td><td class="markdownTableBodyRight">42 未満  </td><td class="markdownTableBodyRight">84 未満  </td><td class="markdownTableBodyRight">168 未満  </td><td class="markdownTableBodyRight">±202 ms  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">HARD、EXTRA  </td><td class="markdownTableBodyRight">±134 ms  </td><td class="markdownTableBodyRight">33.5 未満  </td><td class="markdownTableBodyRight">67 未満  </td><td class="markdownTableBodyRight">134 未満  </td><td class="markdownTableBodyRight">±168 ms  </td></tr>
+</table>
+<p>スライドでは、GREAT と COOL の範囲も受付時間に合わせて広がり、やはりその 4 分の 1 と 2 分の 1 です。GREAT の範囲は 32 ms より狭くなりません（<span class="tt">GreatMinTime</span>）が、ここにある受付時間でそこまで狭くなるものはありません。<a class="elRef" href="../class_judge.html#a5aac4c30b776f4c5a8d27883928d1b48" title="Judge::Grade">Judge::Grade()</a> をご覧ください。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
+長さのあるターゲット</h1>
+<p>始めの操作は受付時間内でなければなりませんが、<b>いつ</b>始めたかで判定は変わりません。大事なのは、全体の長さのうちどれだけ保っていたかです。80 % で GREAT、60 % で COOL、40 % で GOOD、それ未満は MISS です。ターゲットの最後の 20 % が 66.7 ms より短い場合は、66.7 ms 早く離しても GREAT になります。<a class="elRef" href="../class_judge.html#aebbf7abba604e5b5345f8160c3bc9baa" title="Judge::GradeSustain">Judge::GradeSustain()</a> をご覧ください。</p>
+<p>保っている間は、100 ms ごとに 1 つずつ<b>ティック</b>も入ります。最初のティックは、ターゲットの時刻から、早い側の受付時間の 4 分の 1 だけあとです。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
+Judge が 1 フレームですること</h1>
+<ol type="1">
+<li><b>探す。</b> <a class="elRef" href="../class_judge.html#a55ea1169737d86c555010c7312fc00e4" title="Judge::FindTargets">Judge::FindTargets()</a> が、レーンごとに、まだ終わっていない最初のターゲットを探します。操作できるのは最も早いものだけですが、同じ時刻のものと、長さのあるターゲットの途中にあるものは例外です。レーンは最大で 2 本あり、2 本目は 2 つ同時のターゲット用です。</li>
+<li><b>読み取る。</b> それぞれのブースターが、見つかったターゲットを試します。<a class="elRef" href="../class_judge.html#a0d50f22a0b5b190110c01a2b5b37c3d3" title="Judge::UpdateMark">Judge::UpdateMark()</a> です。入力を受け取るターゲットがあれば、そのブースターの番は終わりです。ターゲットの状態（<a class="elRef" href="../struct_mark_state.html" title="MarkState">MarkState</a>）の中には、ブースターごとの部分（<a class="elRef" href="../struct_hold.html" title="Hold">Hold</a>）があります。</li>
+<li><b>確定する。</b> <a class="elRef" href="../class_judge.html#a56185e4a9cdde84b2a8a64363003a310" title="Judge::Settle">Judge::Settle()</a> が、2 つの部分をまとめます。ほとんどのターゲットでは良いほうが、クリティカルとデュアルホールドでは悪いほうが採用されます。2 つ同時のスライドは、両方成功か両方失敗かのどちらかです。</li>
+<li><b>伝える。</b> 結果は、アバターの位置の表示、判定の数、ターゲットが飛んでいく方向に伝えられます。</li>
+<li><b>空打ち。</b> どのターゲットのものでもない入力は、音を鳴らします。ただし、判定のあと 200 ms の間は鳴りません。</li>
+<li><b>ヒット音。</b> 譜面のヒット音は、専用の音声ファイルに入っています。MISS のあとは、次に成功するまで <a class="elRef" href="../class_judge.html#a9a6da6f5c6f45cc4505cccc399b4fc18" title="Judge::GateShot">Judge::GateShot()</a> が音を消します。</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
+アイテム</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">アイテム  </th><th class="markdownTableHeadNone">判定への影響  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">SAFE、SUPER SAFE  </td><td class="markdownTableBodyNone">最初の 10 回または 20 回の MISS が GOOD になる  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">JUST、IMPOSSIBLE  </td><td class="markdownTableBodyNone">GREAT 未満はすべて MISS  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">MIRROR、REVERSE  </td><td class="markdownTableBodyNone">方向が反転する。<a class="elRef" href="../class_judge.html#a2f9ba06650bb3294687472f2b507b0ea" title="Judge::MapDirection">Judge::MapDirection()</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">MUSIC PLAYER  </td><td class="markdownTableBodyNone">ヒット音が消えない  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">PERFECT PLAYER  </td><td class="markdownTableBodyNone">同じ。さらに、すべての AD-LIB が正しい時刻に鳴る  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">BREAK  </td><td class="markdownTableBodyNone">10 回目の MISS で曲が終わる  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
+得点</h1>
+<p>完璧に演奏すると、ちょうど 1,000,000 点です。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">内訳  </th><th class="markdownTableHeadRight">最高  </th><th class="markdownTableHeadNone">計算方法  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">ターゲット  </td><td class="markdownTableBodyRight">850,000  </td><td class="markdownTableBodyNone">すべてのターゲットとティックの重みに応じて割り振る  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">チェイン  </td><td class="markdownTableBodyRight">100,000  </td><td class="markdownTableBodyNone">自分の最大チェイン ÷ 可能な最大チェイン  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">クリア  </td><td class="markdownTableBodyRight">50,000  </td><td class="markdownTableBodyNone">終了時のゲージが 70 % 以上のとき  </td></tr>
+</table>
+<p><b>重み:</b></p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">種類  </th><th class="markdownTableHeadRight">ターゲット  </th><th class="markdownTableHeadRight">ティック 1 つ  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">クリティカル、スライド  </td><td class="markdownTableBodyRight">2  </td><td class="markdownTableBodyRight"></td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">タップ、スピンの 1 回ごと  </td><td class="markdownTableBodyRight">1  </td><td class="markdownTableBodyRight"></td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">ビート、スクラッチ、スライドホールド、デュアルホールド  </td><td class="markdownTableBodyRight">1  </td><td class="markdownTableBodyRight">0.2  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ホールド  </td><td class="markdownTableBodyRight">0.5  </td><td class="markdownTableBodyRight">0.1  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">AD-LIB  </td><td class="markdownTableBodyRight">0.5  </td><td class="markdownTableBodyRight"></td></tr>
+</table>
+<p><a class="elRef" href="../class_score_state.html#ae2038ffc862828ec9255158e6661c021" title="ScoreState::PointValue">ScoreState::PointValue()</a> が譜面全体の重みを合計します。850,000 をその合計で割ったものが、重み 1 の得点です。GREAT ではターゲットの得点がすべて入り、COOL では 75 、GOOD では 50 % です。ティックはいつも満点です。</p>
+<p>小さな数をたくさん足すと、最後の数桁に誤差が出ます。そのため、すべて GREAT、最大チェイン、すべての AD-LIB に成功した演奏では、最後にちょうど 850,000 に直されます。アイテムがターゲットを変えた場合は直されません。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
+チェイン</h1>
+<ul>
+<li>成功するたびに 1 増えます。クリティカルとデュアルホールドでは 2 増えます。</li>
+<li>10 チェインからは、成功したときの増え方が 2 倍に、100 チェインからは 4 倍になります。</li>
+<li>ティックでは 1、デュアルホールドのティックでは 2 増えます。こちらは倍になりません。</li>
+<li>MISS で 0 に戻ります。AD-LIB を逃しても戻りません。</li>
+</ul>
+<p>この倍率があるので、チェインはターゲットの数よりずっと大きくなります。<a class="elRef" href="../class_score_state.html#a9775b0cdd63b291c0a7b3f65eec4d237" title="ScoreState::Setup">ScoreState::Setup()</a> は、すべて GREAT で譜面を 1 度演奏したものとして計算し、可能な最大チェインを調べます。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
+ゲージ</h1>
+<p>開始時は、SIMPLE で 30 、NORMAL で 20 、HARD と EXTRA で 10 % です。70 % 以上でクリアになります。<a class="elRef" href="../class_score_state.html#ae1a28acfa9208aa0ea2e354db5e6cf5e" title="ScoreState::IsClear">ScoreState::IsClear()</a> です。</p>
+<p>判定ごとの増減は、難易度と、その時点のゲージの量で変わります。HARD と EXTRA では次のとおりです。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">ゲージ  </th><th class="markdownTableHeadRight">MISS  </th><th class="markdownTableHeadRight">GOOD  </th><th class="markdownTableHeadRight">COOL  </th><th class="markdownTableHeadRight">GREAT  </th><th class="markdownTableHeadRight">ティック  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">70 % 以上  </td><td class="markdownTableBodyRight">-15  </td><td class="markdownTableBodyRight">0.1  </td><td class="markdownTableBodyRight">0.5  </td><td class="markdownTableBodyRight">1.0  </td><td class="markdownTableBodyRight">0.1  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">50 ～ 70 %  </td><td class="markdownTableBodyRight">-10  </td><td class="markdownTableBodyRight">0.1  </td><td class="markdownTableBodyRight">1.0  </td><td class="markdownTableBodyRight">1.5  </td><td class="markdownTableBodyRight">0.1  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">50 % 未満  </td><td class="markdownTableBodyRight">-5  </td><td class="markdownTableBodyRight">0.3  </td><td class="markdownTableBodyRight">2.0  </td><td class="markdownTableBodyRight">3.0  </td><td class="markdownTableBodyRight">0.1  </td></tr>
+</table>
+<p>これらの数には、「100 ÷ ターゲットの数」が掛けられます。そのため、長い曲ではゲージの動きが小さくなります。この計算では、ティック 2 つをターゲットの 10 分の 1 として数えます。アバターは、増える量と上限を変えますが、減る量は変えません。AD-LIB ではゲージは動きません。<a class="elRef" href="../class_score_state.html#a487481cdf24e580ef72b964cf948a373" title="ScoreState::AddGauge">ScoreState::AddGauge()</a> をご覧ください。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
+結果</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">達成  </th><th class="markdownTableHeadNone">条件  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">クリア  </td><td class="markdownTableBodyNone">ゲージが 70 % 以上  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ノーミス  </td><td class="markdownTableBodyNone">MISS が 1 つもない。シールドで GOOD になったものは数えない  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">フルチェイン  </td><td class="markdownTableBodyNone">ノーミスで、すべての AD-LIB に成功  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">パーフェクト  </td><td class="markdownTableBodyNone">ちょうど 1,000,000 点  </td></tr>
+</table>
+<p>ランクは得点で決まります。最高ランクは 900,000 点からで、そのあとは 800,000 点、700,000 点、500,000 点、300,000 点です。ほかに、950,000 点と 990,000 点にも目標があります。<a class="elRef" href="../result_8cpp.html#adb66d0d7c762c3359a41895f8bf203ee" title="RankOf">RankOf()</a> と <a class="elRef" href="../result_8cpp.html#adecf0619476ce57da67f6e3d19991723" title="GoalOf">GoalOf()</a> をご覧ください。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
+ソースコードでの場所</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">知りたいこと  </th><th class="markdownTableHeadNone">関数  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">入力がどのターゲットのものか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#a55ea1169737d86c555010c7312fc00e4" title="Judge::FindTargets">Judge::FindTargets()</a> と <a class="elRef" href="../class_judge.html#a0d50f22a0b5b190110c01a2b5b37c3d3" title="Judge::UpdateMark">Judge::UpdateMark()</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">押したタイミングの判定  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#a5aac4c30b776f4c5a8d27883928d1b48" title="Judge::Grade">Judge::Grade()</a>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">長さのあるターゲットの判定  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#aebbf7abba604e5b5345f8160c3bc9baa" title="Judge::GradeSustain">Judge::GradeSustain()</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">スティックの入力が正しいか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#a0b553ed29d6bea9ad6941a014a0ab9ca" title="Judge::IsFlicked">Judge::IsFlicked()</a>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">ターゲットがいつ終わるか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#a56185e4a9cdde84b2a8a64363003a310" title="Judge::Settle">Judge::Settle()</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ヒット音がいつ聞こえるか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_judge.html#a9a6da6f5c6f45cc4505cccc399b4fc18" title="Judge::GateShot">Judge::GateShot()</a>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">得点とチェインがどれだけ増えるか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_score_state.html#ad33197eb426d2feb98014751af520f79" title="ScoreState::Advance">ScoreState::Advance()</a> と <a class="elRef" href="../class_score_state.html#a72a1aca4d2d034d5b59d1dc22d8fbefa" title="ScoreState::AddResult">ScoreState::AddResult()</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ゲージがどう動くか  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_score_state.html#a487481cdf24e580ef72b964cf948a373" title="ScoreState::AddGauge">ScoreState::AddGauge()</a>  </td></tr>
+</table>
+<p>このページの数値は、<span class="tt"><a class="elRef" href="../score_8cpp.html">score.cpp</a></span>、<span class="tt"><a class="elRef" href="../stage_8cpp.html">stage.cpp</a></span>、<span class="tt">system.cfg</span> から読み取ったものです。 </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="guide_gameplay.html">ゲームの仕組み</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

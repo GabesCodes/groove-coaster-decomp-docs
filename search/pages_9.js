@@ -7,7 +7,7 @@ var searchData=
   ['cgametask_4',['5. The game: CGameTask',['../guide_game.html#autotoc_md25',1,'']]],
   ['cgametotaltask_5',['2. The outer loop: CGameTotalTask',['../guide_game.html#autotoc_md22',1,'']]],
   ['chain_6',['Chain',['../guide_judging.html#autotoc_md36',1,'']]],
-  ['check_20it_7',['Check it',['../guide_style.html#autotoc_md46',1,'']]],
+  ['check_20it_7',['Check it',['../guide_style.html#autotoc_md47',1,'']]],
   ['check_20your_20version_8',['Check your version',['../guide_gamefiles.html#autotoc_md14',1,'']]],
   ['clock_9',['The clock',['../guide_judging.html#autotoc_md29',1,'']]],
   ['code_10',['Working on the code',['../guide_working.html',1,'']]],

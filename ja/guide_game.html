@@ -1,0 +1,303 @@
+<!-- HTML header for doxygen 1.18.0-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Groove Coaster 4MAX: 起動からゲームオーバーまで</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="site.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript">DoxygenAwesomeDarkModeToggle.init()</script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript">DoxygenAwesomeFragmentCopyButton.init()</script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript">DoxygenAwesomeParagraphLink.init()</script>
+<script type="text/javascript" src="doxygen-awesome-interactive-toc.js"></script>
+<script type="text/javascript">DoxygenAwesomeInteractiveToc.init()</script>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Groove Coaster 4MAX<span id="projectnumber">&#160;4.71</span>
+   </div>
+   <div id="projectbrief">デコンパイルしたソースコード</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+<div id="languages"><a href="../guide_game.html" lang="en">English</a><a href="guide_game.html" lang="ja" aria-current="true">日本語</a></div></div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('guide_game.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">起動からゲームオーバーまで </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_ja__game"></a></p>
+<p>プログラム全体は、<b>タスク</b>の一覧でできています。1 つの画面が 1 つのタスクで、その上にある 3 つのタスクが、次にどの画面を出すかを決めます。このページでは、それを順番に見ていきます。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+1 フレームの流れ</h1>
+<p>プログラムは 1 秒間に 60 フレームで動きます。1 フレームの中では、次の順番で処理します。</p>
+<ol type="1">
+<li>ブースターのスイッチを読み取ります。</li>
+<li>すべてのタスクの <span class="tt">Update()</span> を呼びます。優先度の数字が小さいものが先です。</li>
+<li><a class="elRef" href="../class_c_input_manager.html#a66f9941cab524acd981e9afabc7102b0" title="CInputManager::Update">CInputManager::Update()</a> が、スイッチの状態をこのフレームのボタン入力として記録します。そのため、タスクから見えるのは、いつも<b>1 つ前</b>のフレームのボタンです。ゲームのタイミング設定は、これを前提にしています。</li>
+<li>すべてのタスクの <span class="tt">Draw()</span> を呼び、画面を表示します。</li>
+</ol>
+<p>画面は、時間ではなくフレームを数えます。曲も同じで、曲の時計はフレーム番号に 1000/60 ms を掛けたものです。音楽がそこからずれると、<a class="elRef" href="../class_c_tune_game_manager.html#a5d3646168b83d84c544bee4918804ba5" title="CTuneGameManager::SyncMusic">CTuneGameManager::SyncMusic()</a> が音楽のほうを動かして合わせます。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+画面</h1>
+<p>どの画面も <a class="elRef" href="../class_c_seq_task_base.html" title="CSeqTaskBase">CSeqTaskBase</a> で、次の状態を持ちます。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">状態  </th><th class="markdownTableHeadNone">意味  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">1 <span class="tt"><a class="elRef" href="../task_8h.html#a210b091f145b3340319134606d6ae42baffdaff007c548c482d241d0122d5bfa1">TASK_LOADING</a></span>  </td><td class="markdownTableBodyNone">ムービーと画像を読み込んでいる  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">2 <span class="tt"><a class="elRef" href="../task_8h.html#a210b091f145b3340319134606d6ae42ba54b7c9a11689d93d534ff3195eaf26ee">TASK_LOADED</a></span>  </td><td class="markdownTableBodyNone">すべてそろった。画面がスクリプトを開始する  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">3 <span class="tt"><a class="elRef" href="../task_8h.html#a210b091f145b3340319134606d6ae42ba9bd2895158d9e7c8cf80b57659fcba50">TASK_RUNNING</a></span>  </td><td class="markdownTableBodyNone">プレイヤーに見えている  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">99 <span class="tt"><a class="elRef" href="../task_8h.html#a210b091f145b3340319134606d6ae42ba1b2f2d56325bcf3f8f476795b4dd560d">TASK_ENDING</a></span>  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_seq_task_base.html#a2cc9521df7e6e9881d4926692ab4afd7" title="CSeqTaskBase::Close">CSeqTaskBase::Close()</a> が呼ばれた  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0 <span class="tt"><a class="elRef" href="../task_8h.html#a210b091f145b3340319134606d6ae42ba43b91c44d220cd7968163944425dc95f">TASK_ENDED</a></span>  </td><td class="markdownTableBodyNone">子のタスクが終わるのを待ってから、自分を取り除く  </td></tr>
+</table>
+<p>画面の動作のほとんどは<b>スクリプト</b>です。スクリプトは <a class="elRef" href="../struct_seq_command.html" title="SeqCommand">SeqCommand</a> を並べた表で、「ムービーのこの部分を再生する」「このラベルまで待つ」「この関数がはいと答えるまで呼び続ける」といった行からできています。<a class="elRef" href="../class_c_seq___base.html" title="CSeq_Base">CSeq_Base</a> が、それを毎フレーム少しずつ進めます。</p>
+<p>親のタスクは <a class="elRef" href="../struct_task_place.html#ad32fa13bf15000c885ab2f40c8164898" title="TaskPlace::Start">TaskPlace::Start()</a> で子を開始し、まだいるかどうかを毎フレーム <span class="tt">HasChild()</span> で確かめます。タスクどうしの連携は、これだけです。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+1. 起動</h1>
+<p>元のプログラムは <span class="tt">0063C360</span> から始まります。<span class="tt">system.cfg</span>、<span class="tt">expconfig.cfg</span>、<span class="tt">debug.cfg</span>、<span class="tt">score.cfg</span> を読み込み、Direct3D デバイス、レンダラーとフォント、ムービープレーヤー、入力を用意します。そのあと、1 フレームに 1 段階ずつ進みます（<span class="tt">0063C860</span>）。</p>
+<ol type="1">
+<li>サウンドを読み込みます。</li>
+<li>常に動くタスクを開始します。フレームの最初に動く <a class="elRef" href="../class_c_loop_first_task.html" title="CLoopFirstTask">CLoopFirstTask</a>、最後に動く <a class="elRef" href="../class_c_loop_last_task.html" title="CLoopLastTask">CLoopLastTask</a>、そしてプレイヤーの記録とネットワークを受け持つ <a class="elRef" href="../class_c_nesys_comm_task.html" title="CNesysCommTask">CNesysCommTask</a> です。</li>
+<li>店舗側の設定（<a class="elRef" href="../class_c_backup_data.html" title="CBackupData">CBackupData</a>）を読み込み、次に曲、アバター、アイテム、称号のリスト（<a class="elRef" href="../class_c_tune_game_param_manager.html" title="CTuneGameParamManager">CTuneGameParamManager</a>）を読み込みます。</li>
+<li>アイテムの画像を読み込みます。</li>
+<li><a class="elRef" href="../class_c_common2_d_task.html" title="CCommon2DTask">CCommon2DTask</a> と <a class="elRef" href="../class_c_common3_d_task.html" title="CCommon3DTask">CCommon3DTask</a> を開始します。前者は全メニュー共通のヘッダー、フッター、残り時間で、後者はメニューの背景のトンネルです。</li>
+<li><a class="elRef" href="../class_c_game_total_task.html" title="CGameTotalTask">CGameTotalTask</a> を開始します。ここから先は、これが全体を管理します。</li>
+</ol>
+<dl class="section note"><dt>覚え書き</dt><dd>元のプログラムは、筐体のコンピューター、コイン投入口、ネットワークも確認し、エラーを表示します。こちらのプログラム（<span class="tt">port/flow/main.cpp</span>）では省いています。</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+2. 外側のループ: CGameTotalTask</h1>
+<p>プログラムが動いている間、次の 4 つの段階を繰り返します。</p>
+<div class="fragment"><div class="line">(1) ──► (2) ──► (3) ──► (4) ──┐</div>
+<div class="line">         ▲       │            │</div>
+<div class="line">         ├───────┘            │</div>
+<div class="line">         └────────────────────┘</div>
+</div><!-- fragment --><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">段階  </th><th class="markdownTableHeadNone">タスク  </th><th class="markdownTableHeadNone">終わるとき  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">(1) 注意書き  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_notice_task.html" title="CNoticeTask">CNoticeTask</a>  </td><td class="markdownTableBodyNone">ムービーが終わったとき。起動直後に 1 度だけ表示  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">(2) デモのループ  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_demo_loop_task.html" title="CDemoLoopTask">CDemoLoopTask</a>  </td><td class="markdownTableBodyNone">クレジットがある状態でボタンが押されるかコインが入ったとき、またはカードがかざされたとき。カードの場合、この時点でクレジットは不要  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">(3) スタート画面  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_start_task.html" title="CStartTask">CStartTask</a>  </td><td class="markdownTableBodyNone">プレイヤーが開始したとき、やめたとき、時間切れになったとき。やめた場合と時間切れの場合は (2) に戻る  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">(4) ゲーム  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_game_task.html" title="CGameTask">CGameTask</a>  </td><td class="markdownTableBodyNone">ゲームオーバーになったとき。(2) に戻る  </td></tr>
+</table>
+<p>これらと並行して、<a class="elRef" href="../class_c_stage_bgm_task.html" title="CStageBgmTask">CStageBgmTask</a>（選曲画面の試聴）と <a class="elRef" href="../class_c_voice_task.html" title="CVoiceTask">CVoiceTask</a>（ナビゲーターの声）も動かしています。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+3. デモのループ: CDemoLoopTask</h1>
+<p>だれも遊んでいない間は、次の画面が順番に現れ、最後まで行くと最初に戻ります。</p>
+<p><b>ロゴ</b>（<a class="elRef" href="../class_c_signature_task.html" title="CSignatureTask">CSignatureTask</a>） → <b>ニュース</b>（<a class="elRef" href="../class_c_news_task.html" title="CNewsTask">CNewsTask</a>） → <b>タイトル</b>（<a class="elRef" href="../class_c_title_task.html" title="CTitleTask">CTitleTask</a>） → <b>ヒットチャート</b> → <b>デモプレイ</b>（<a class="elRef" href="../class_c_demo_play_task.html" title="CDemoPlayTask">CDemoPlayTask</a>） → <b>ランキング</b> → ロゴ</p>
+<ul>
+<li>デモプレイは本物の曲です。通常の演奏と同じコードを使い、プログラムが自分で演奏します。<a class="elRef" href="../class_judge.html#a2047c42d3395ee270430fa97537ff691" title="Judge::SetAuto">Judge::SetAuto()</a> をご覧ください。</li>
+<li>どの画面も <span class="tt">expconfig.cfg</span> で出さないようにできます。ロゴとタイトルは、最初の 1 回は必ず表示されます。</li>
+<li>ゲームのあとは、ランキングがあればそれが最初に出ます。</li>
+<li>ヒットチャートとランキングにはサーバーが必要です。こちらのプログラムでは、どちらも飛ばします。</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+4. スタート画面: CStartTask</h1>
+<ol type="1">
+<li>NESiCA カードか、カードなしで遊ぶためのボタンを待ちます。</li>
+<li>カードがある場合は、それを確認します。新しいカードなら名前を聞きます（<span class="tt"><a class="elRef" href="../nameentry_8cpp.html">nameentry.cpp</a></span>）。登録済みのカードならプレイヤーを表示し、このカードを使うかどうかを聞きます。</li>
+<li>クレジットを消費します。なければコインを待ちます。新しいカードの最初のゲームは無料です。</li>
+<li>結果を外側のループに伝えます。カードで遊ぶ、ゲストで遊ぶ、デモのループに戻る、のどれかです。</li>
+</ol>
+<p>どの質問にも制限時間があります。時間切れになると、デモのループに戻ります。</p>
+<dl class="section note"><dt>覚え書き</dt><dd>こちらのプログラムでは、カードは 1 つのファイルです。いつもカードがある状態で、プレイは無料です。</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+5. ゲーム: CGameTask</h1>
+<p><a class="elRef" href="../class_c_game_task.html#a96646e5e23223fab77b8c4fbc85e1b8a" title="CGameTask::Update">CGameTask::Update()</a> は、<a class="elRef" href="../credit_8h.html#af20f26d4dd00b8c250a6496db6e5dfbd" title="CreditState">CreditState</a> の段階を並べた 1 本の長いリストです。1 人で遊ぶ場合は、次の順番で進みます。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">段階  </th><th class="markdownTableHeadNone">タスク  </th><th class="markdownTableHeadNone">起こること  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">報酬  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_trophy_reward_task.html" title="CTrophyRewardTask">CTrophyRewardTask</a>  </td><td class="markdownTableBodyNone">カードがあり、トロフィーで新しく何かを獲得した場合だけ  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">カスタマイズ  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_custom_task.html" title="CCustomTask">CCustomTask</a>  </td><td class="markdownTableBodyNone">アバター、称号、ナビゲーター、振動の強さ  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">ゲームの種類  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_select_game_task.html" title="CSelectGameTask">CSelectGameTask</a>  </td><td class="markdownTableBodyNone">1 人プレイ、店内マッチング、イベント、チュートリアル  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">選曲  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_select_music_task.html" title="CSelectMusicTask">CSelectMusicTask</a>  </td><td class="markdownTableBodyNone">曲のリスト  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">曲の設定  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_difficulty_task.html" title="CDifficultyTask">CDifficultyTask</a>  </td><td class="markdownTableBodyNone">難易度、アイテム、スキン、タップ音  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">演奏  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_game_main_task.html" title="CGameMainTask">CGameMainTask</a>  </td><td class="markdownTableBodyNone">曲の演奏。下で説明します  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">リザルト  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_result_task.html" title="CResultTask">CResultTask</a>  </td><td class="markdownTableBodyNone">判定の数、スコア、ランク、コイン  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"><em>曲が残っている間、選曲からリザルトまでを繰り返す</em>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">報酬  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_reward_task.html" title="CRewardTask">CRewardTask</a>  </td><td class="markdownTableBodyNone">カードがある場合だけ。コイン、新しい称号、進み具合  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ゲームオーバー  </td><td class="markdownTableBodyNone"><a class="elRef" href="../class_c_game_over_task.html" title="CGameOverTask">CGameOverTask</a>  </td><td class="markdownTableBodyNone">ナビゲーターがお別れを言い、選んだ設定を保存する  </td></tr>
+</table>
+<ul>
+<li><b>遊べる曲数</b>は店舗側の設定（<a class="elRef" href="../struct_score_rule.html#a9839e8191aba7161c9dbe47f7034da85" title="ScoreRule::stages">ScoreRule::stages</a>）です。出荷時は 2 曲、こちらのプログラムでは 3 曲です。店内マッチングとイベントには専用の曲数があり、イベントはいつも 3 曲です。</li>
+<li><b>チュートリアル</b>は独立した 1 曲です。曲数には数えられず、終わるとゲームの種類の選択に戻ります。</li>
+<li><b>ゲスト</b>の場合、報酬は飛ばされます。</li>
+<li>スタンプ、イベントの報酬、マッチング、イベントのルール、解禁ショップもこのリストに入っています。サーバーか 2 台目の筐体が必要なので、こちらのプログラムでは飛ばします。</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+6. 1 曲の演奏: CGameMainTask</h1>
+<p><a class="elRef" href="../class_c_game_main_task.html" title="CGameMainTask">CGameMainTask</a> は <a class="elRef" href="../class_c_tune_game_manager.html#aba5ddb6792571fdfd4693cecbfb2b50e" title="CTuneGameManager::Run">CTuneGameManager::Run()</a> を呼ぶだけです。これが <a class="elRef" href="../tune_8h.html#ae89a94b52788148ba2ec11bafe138a77" title="TuneStep">TuneStep</a> の段階を順に進めます。</p>
+<ol type="1">
+<li><b>読み込み</b>: テクスチャ、譜面（<a class="elRef" href="../class_c_tune_game_manager.html#a1fcec906f792fdea00e7aa461127ac24" title="CTuneGameManager::LoadStage">CTuneGameManager::LoadStage()</a>）、スキン、アバター、背景、曲名、音楽を読み込みます。LoadStage() は、プレイヤーごとに <a class="elRef" href="../class_judge.html" title="Judge">Judge</a> と <a class="elRef" href="../class_score_state.html" title="ScoreState">ScoreState</a> も作ります。スコア側は、譜面を 1 度だけ完璧に演奏したものとして計算し、可能な最大チェイン数を調べます。</li>
+<li><b>準備</b>: その曲で使う操作を表示します。ボタンを押すか、15.9 秒たつと先に進みます。</li>
+<li><b>演奏</b>: 1 フレームに 1 段階ずつ進みます。<ul>
+<li><a class="elRef" href="../class_c_tune_game_manager.html#a5d3646168b83d84c544bee4918804ba5" title="CTuneGameManager::SyncMusic">CTuneGameManager::SyncMusic()</a> が、音楽と時計を合わせます。</li>
+<li><a class="elRef" href="../class_c_tune_game_manager.html#ad808e73b289ac69996e26ea48e8c9b5a" title="CTuneGameManager::UpdateFrame">CTuneGameManager::UpdateFrame()</a> が、コース、カメラ、アバターの位置を決めます。</li>
+<li><a class="elRef" href="../class_c_tune_game_manager.html#acdff237cca0cc68d647813f778601847" title="CTuneGameManager::UpdateFeedback">CTuneGameManager::UpdateFeedback()</a> が、判定と集計をします。詳しくは <a class="el" href="guide_judging.html" title="判定とスコア">判定とスコア</a> をご覧ください。タップ音を鳴らし、ヒット音の出し入れもします。</li>
+<li>更新のあと、同じ数値を使って画面を描きます。</li>
+</ul>
+</li>
+<li><b>終了</b>: 曲の長さが終わったとき、またはアイテム BREAK を使っていて 10 回目の MISS から 2 秒たったときです。結果は <a class="elRef" href="../class_c_player_data.html#af9525869ca3f99e5fbf8b5107b3efeb6" title="CPlayerData::AddResult">CPlayerData::AddResult()</a> に渡され、リザルト画面がそこから読み取ります。</li>
+</ol>
+<p>ゲージが足りなくても、曲は途中で終わりません。ゲージは、最後にクリアかどうかを決めるだけです。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
+7. ゲームオーバー: CGameOverTask</h1>
+<p>次に遊ぶときのために設定を保存し、書き込みが終わるのを待ち、「thank you for playing」の画面を出して、ナビゲーターがお別れを言います。そのあと <a class="elRef" href="../class_c_game_task.html" title="CGameTask">CGameTask</a> が終わり、<a class="elRef" href="../class_c_game_total_task.html" title="CGameTotalTask">CGameTotalTask</a> がデモのループに戻して、3 の段階からもう一度始まります。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
+ソースコードのどこを見るか</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">内容  </th><th class="markdownTableHeadNone">ファイル  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">外側のループ、デモのループ  </td><td class="markdownTableBodyNone"><span class="tt">gametotal</span>, <span class="tt">demoloop</span>, <span class="tt">attract</span>, <span class="tt">title</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">スタート画面、名前の入力  </td><td class="markdownTableBodyNone"><span class="tt">start</span>, <span class="tt">nameentry</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">ゲームの段階  </td><td class="markdownTableBodyNone"><span class="tt">credit</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">メニュー  </td><td class="markdownTableBodyNone"><span class="tt">custom</span>, <span class="tt">selectgame</span>, <span class="tt">selectmusic</span>, <span class="tt">difficulty</span>, <span class="tt">result</span>, <span class="tt">reward</span>, <span class="tt">trophy</span>, <span class="tt">gameover</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">タスクとスクリプト  </td><td class="markdownTableBodyNone"><span class="tt">task</span>, <span class="tt">seqtask</span>, <span class="tt">sequence</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">演奏  </td><td class="markdownTableBodyNone"><span class="tt">gametask</span>, <span class="tt">tune</span>, <span class="tt">view</span>, <span class="tt">feedback</span>, <span class="tt">judge</span>, <span class="tt">score</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">プレイヤーの記録  </td><td class="markdownTableBodyNone"><span class="tt">session</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">こちらのプログラムが筐体の代わりに用意したもの  </td><td class="markdownTableBodyNone"><span class="tt">port/flow</span>  </td></tr>
+</table>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="guide_gameplay.html">ゲームの仕組み</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
